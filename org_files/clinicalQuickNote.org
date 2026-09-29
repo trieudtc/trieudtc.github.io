@@ -84,6 +84,43 @@
        - Thường do tăng mineralocorticoid (cường aldosterone, dùng hydrocortisone, fludrocortison hoặc predni, methylpredni liều cao)
        - *Acetazolamide (Diamox):* lợi tiểu ức chế tái hấp thu HCO3-, kèm theo tăng thải Na. Liều 5-10mg/kg (IV or PO), tác dụng tối đa sau 15 giờ.  
        - *HCl:* chỉ dùng khi kiềm máu nặng (PH >7.5), last resort, không thấy trên thị trường
+** Toan chuyển hóa
+*** Phân tích khí máu động mạch (theo Marriot)
+**** Bù trừ
+      - Toan chuyển hóa: ∆PaCO2 = 1.2 × ∆HCO3
+      - Kiềm chuyển hóa: ∆PaCO2 = 0.7 × ∆HCO3. Thụ thể hóa học hoạt động yếu ở dk bình thường nên dễ kích thích hơn là ức chế -> bù trừ ức chế hô hấp kém hơn trong kiềm chuyển hóa. 
+      - Toan hô hâp cấp: ∆HCO3 = 0.1 × ∆PaCO2
+      - Kiềm hô hấp cấp: ∆HCO3 = 0.2 × ∆PaCO2
+      - Toan/ kiềm hô hấp mạn: ∆HCO3 = 0.4 × ∆PaCO2
+**** Anion gap
+      - albumin is the principal unmeasured anion, and the principal determinant of the anion gap
+      - AGc = AG + 2.5 × (4.5 – [albumin in g/dL])
+      - HIGH AG: nguyên nhân: lactic acidosis, diabetic ketoacidosis, and advanced renal failure (where there is loss of H+ secretion in the distal tubules of the kidneys).
+      - NORMAL AG: nguyên nhân diarrhea, saline infusion, and early renal failure (where there is loss of bicarbonate reabsorption in the proximal tubules). HCO3 mất thay bằng clo tăng to maintain electrical charge neutrality; do đó toan chuyển hóa anion gap bình thường còn gọi là hyperchloremic metabolic acidosis. (In high AG metabolic acidoses, the remaining anions from the dissociated acids balance the loss of HCO3, so there is no associated hyperchloremia.) 
+**** The Gap-Gap Ratio
+      - AG Excess/HCO3 Deficit = (AG – 12)/(24 – HCO3)
+      - Giúp xác định rối loạn kết hợp (a normal AG metabolic acidosis - giảm or a metabolic alkalosis - tăng)
+      - Lâm sàng: trong toan đái tháo đường toan ceton, đường huyết và lâm sàng cải thiện nhưng vẫn còn toan chuyển hóa, làm gì tiếp theo? (thêm insulin, thêm dịch, ...?). Trả lời: xem in the gapgap ratio; xử trí ban đầu truyền dịch muối đẳng trương nhiều sẽ gây toan chuyển hóa anion gap bình thường, do đó HCO3 vẫn thấp nhưng the gap-gap ratio sẽ thấp <1, như vậy đánh giá bằng the gapgap ratio sẽ chính xác hơn. 
+*** ORGANIC ACIDOSES (lactic và ceton đái tháo đường/ rượu)
+**** Toan acid lactic
+***** Chuyển hóa lactate
+      - Phân giải pyruvate by LDH: 25% cơ xương, 25% da, 20% Hồng cầu, 20% não, 10% ruột. Neutrophil hoạt hóa là nguồn bổ sung trong tình trạng viêm như ARDS
+      - Bình thường <= 2mmol/L. CHuyển hóa bởi gan 60%, thận 30%, tim 10%
+      - trong shock, lactate tăng trên 4 tăng tỷ lệ tử vong trong 72 giờ
+      - độ thanh thải có giá trị tiên lượng hơn là mức tăng ban đầu. bình thường hóa trong 24 giờ có tỷ lệ tử vong thấp nhất. 
+      - Tăng lactate trong nhiễm trùng huyết do tăng tạo pyruvate và defect in O2 utilization in mitochondria, called cytopathic hypoxia. cytokine or bacterial toxin-induced inhibition of pyruvate dehydrogenase, the enzyme responsible for pyruvate entry into mitochondria, chứ không phải giảm oxy mô. 
+***** Nguyên nhân
+      - Sốc
+      - Hội chứng đáp ứng viêm toàn thân: tăng lactate nhẹ (2-5 meq/L) với tỷ lệ lactate:pyruvate và PH bình thường. Gọi là  stress hyperlactatemia, do tăng pyruvate chứ không phải giảm oxy mô hay rối loạn sử dụng oxy. Trong trường hợp sốc tỷ lệ lactate:pyruvate tăng và PH giảm
+      - Thiếu Thiamine: co-factor for pyruvate dehydrogenase. Thiamine deficiency may be more common than suspected in critically ill patients, and should be considered in all cases of unexplained lactic acidosis.
+      - Thuốc: metformin, antiretroviral agents, epinephrine, nitroprusside, and linezolid. Ngoại trừ epinephrine gây tăng lactate do tăng pyruvate, các thuốc khác due to an impairment of oxidative metabolism, and can be lethal if left undetected.
+      - Non-Pharmaceutical Toxidromes: with cyanide, carbon monoxide, and propylene glycol. The intravenous drugs that use propylene glycol as a solvent include lorazepam, diazepam, esmolol, nitroglycerin, and phenytoin. About 55–75% of propylene glycol is metabolized by the liver and the primary metabolites are lactate and pyruvate (24). Propylene glycol toxicity (i.e., agitation, coma, seizures, hypotension, and lactic acidosis) has been reported in 19% to 66% of patients receiving high-dose intravenous lorazepam for more than 2 days. 
+      - Lactic Alkalosis: Severe alkalosis (respiratory or metabolic) can raise blood lactate levels as a result of increased activity of pH-dependent enzymes in the glycolytic pathway. Chỉ khi PH > 7.6 mới rõ, hoặc khi gan suy. 
+      - Nguyên nhân khác: generalized seizures (from hypermetabolism), hepatic insufficiency (from reduced lactate clearance), acute asthma (from enhanced lactate production by the respiratory muscles), and hematologic malignancies (rare). Hyperlactatemia associated with hepatic insufficiency is often mild. Hyperlactatemia that accompanies generalized seizures can be severe (with lactate levels of 15 mmol/L) but is transient.
+
+***** D-Lactic Acidosis
+      - Đồng phân ở người là đồng phân L. Một số vk tiết đồng phân D, thường toan chuyển hóa kết hợp bệnh não chuyển hóa. . Most cases of d-lactic acidosis have been reported after extensive small bowel resection or after jejunoileal bypass for morbid obesity. XN chuẩn chỉ làm đồng phân L, khi nghi ngờ phải yêu cầu là đông phân D. 
+      - 
 ** Hạ Kali máu
 *** Phân bố kali
     - Tổng lượng: 50-55meq/kg. -> 70kg # 3500meq. 98% nội bào.
@@ -156,6 +193,45 @@
        + (TTM) 3g MgSO4 trong 15-20p. 2 ống MgSO4 15% 10ml pha NaCL 100ml c g/p
        + x 3 lần nếu khôg hiệu quả. (phác đồ tối đa 9 g trong 1 giờ của nghiên cứu LOMAGHI)
        + Nghiên cứu Biesenbach P (2018): nồng độ Mg máu đã giảm gần 30% sau 6 giờ, kể từ khi kết thúc liều bolus MgSO4 4.8 g. Theo ước tính 15 g MgSO4 nâng Mg từ 0.8 lên 3.0 mmol/L, vậy nên sau 9 g ban đầu, nếu dùng tiếp thì phải định lượng Mg máu đảm bảo trong ngưỡng an toàn. Có thể dùng nồng độ Mg độc tính trong sản khoa để giới hạn liều lượng Mg sử dụng và mục tiêu Mg (chẳng hạn không quá 3, tốt nhất 2 mmol/L).
+** Hạ Natri máu
+*** Sinh lý
+    - 3 Major hoocmôn: Angiotensin II, Aldosterone, ADH
+    - 7 Minor hoocmôn: CRH, ACTH, Cortisol, ANP, BNP, Insulin, Catecholamines
+    - 2 Critical Enzymes: Renin, Anigotensin converting
+    - 2 Axes: Renin-angiotensin-aldosterone (RAA) and Hypothalamic-pituitary-adrenal (HPA)
+    - Angiotensin, aldosteron, BNP thường ảnh hường cả H20 và Na nên ít gây hạ natri, trừ ADH chủ yếu ảnh hường H2O (nên hạ natri máu hầu như có liên quan ADH)
+*** Triệu chứng (chủ yếu thần kinh)
+    - Cấp: 125 - 130. Mạn 120 - 125
+      + Mệt
+      + Đau đầu
+      + Buồn nôn, nôn
+    - Cấp 120 - 125. Mạn 110 - 120
+      + Lú lẫn
+      + Co giật
+      + Hôn mê
+*** Tiếp cận chẩn đoán
+    - Loại trừ hạ natri tăng áp lức thẩm thấu: tăng đường, manitol
+    - Loại trừ hạ natri giả: tăng triglycerid, tăng protein máu
+    - Kiểm tra tỷ trọng nước tiểu
+    - Kiểm tra natri niệu (U_Na <25mEq/L, U_Na>40mEq/L)
+    - Chưa thấy ổn lắm
+** Điều trị
+    - Cũ: tốc độ <= 0.5 mEq/L/hr (không còn khuyến cáo)
+    - Mới: <=6 mEq/L trong 24 giờ đầu (vd 115 -> 121 meq/L over a day)
+    - Nếu có triệu chứng thần kinh nặng, tăng nhanh trong vài giờ đến khi cải thiện triệu chứng rồi giữ như vậy trong ngày. 
+    - Nguy cơ hủy myelin liên quan đến hạ natri máu mạn (xảy ra 2-6 ngày sau khi nâng nhanh Na, triệu chứng nặng và không đảo ngược được - yếu liệt, thay đổi tri giác, lú lẫn, hôn mê, Locked in). Nếu không chắc hạ Natri máu cấp trong vòng 48 giờ, đừng bao giờ nâng nhanh nếu bệnh nhân triệu chứng nhẹ hoặc không triệu chứng.
+    - Công thức bù 3% nhanh: tốc độ ml/hr = kg x tốc độ tăng mong muốn (mEq/L/hr). VD nam 46kg, nâng 0.5meq/L/hr -> 23ml/ giờ. 
+    - NaCl 0.9% nên dùng cho bệnh nhân thiếu dịch và có triệu chứng nhẹ đến trung bình. Tốc độ ml/hr = kg x 1.5, ước lượng xấp xỉ nâng 6meq/L/ngày. VD 46kg, nam -> 69ml/hr
+    - Note: Điều trị NaCl 0.9% cho bệnh nhân SiADH ( nồng độ thẩm thấu nước tiểu thường cố định 400-600mos/kg) có thể làm nặng hơn tình trạng hạ natri máu, do bệnh nhân bị cô đặc nước tiểu, natri thải qua nước tiểu nhưng giữ lại nước. 
+    - Nên kiểm tra lại mỗi 2 - 8 giờ. 
+** Điều trị mới nhất
+    - Cần xem lại các khuyến cáo mới nhất, đang có xu hướng bolus ngắt quãng NaCl 3% so với truyền liên tục
+    - Treatment Guidelines for Hyponatremia - Stay the Course: https://pmc.ncbi.nlm.nih.gov/articles/PMC10843202/
+    - academic.oup.com/jcem/article/107/8/2362/6578514
+    - Hyponatraemia—treatment standard 2024: academic.oup.com/ndt/article/39/10/1583/7713921
+    - Clinical practice guideline on diagnosis and treatment of hyponatraemia : https://academic.oup.com/ejendo/article/170/3/G1/6668028
+    - Diagnosis and Treatment of Hyponatremia: Compilation of the Guidelines : https://pmc.ncbi.nlm.nih.gov/articles/PMC5407738/
+    - Role of potassium in hypokalemia-induced hyponatremia: https://pubmed.ncbi.nlm.nih.gov/15235925/
 * Phác đồ tiệt trừ HP
   - Phác đồ [[./img/clinicalQuickNote_phacDoHp.jpg]]
   - Liều thuốc [[./img/clinicalQuickNote_thuocHp.jpg]]
@@ -300,6 +376,9 @@
 *** Cơn tăng huyết áp cấp cứu
     - For adults with a compelling condition (ie, aortic dissection, severe preeclampsia or eclampsia, or pheochromocytoma crisis), SBP should be reduced to less than 140 mm Hg during the first hour and to less than 120 mm Hg in aortic dissection.
     - For adults without a compelling condition, SBP should be reduced by no more than 25% within the first hour; then, if stable, to 160/100 mm Hg within the next 2 to 6 hours; and then cautiously to normal during the following 24 to 48 hours.
+*** Tiếp cận bệnh nhân tăng huyết áp cấp cứu
+**** CLS cần làm ngay
+    1. 
 ** Bệnh cơ tim
 *** Sarcoidosis
     - Do thâm nhiễm Sarcoid
@@ -426,3 +505,17 @@
 * Thuốc
 ** Thuốc tim mạch
 ** Tiêu sợi huyết
+* Sốt kéo dài CRNN
+  - https://www.aafp.org/afp/2022/0200/p137
+* Chăm sóc bệnh nhân ICU
+** Chăm sóc sonde tiểu
+*** Khi nào thì phải thay sonde tiểu lưu? 
+    - Hiện không có khuyến cáo về thời gian phải thay sonde tiểu lưu nếu không có nhiễm trùng, hư hại, ...
+*** Kẹp tập tiểu vs đẻ chảy tự do trước khi rút
+    - Không có bằng chứng cho thấy kẹp tập tiểu tốt hơn để chảy tự do trước khi rút trong ngắn ngày, thậm chí có bằng chứng ít mạnh cho thấy kẹp có nguy cơ nhiễm trùng cao hơn
+** Chăm sóc ống nuôi ăn mũi dạ dày
+*** Thời gian lưu ống NTG
+   - Không có khuyến cáo về thời gian phải thay, thường không dùng quá lâu < 4-6 tuần, nếu lâu hơn cần phương pháp khác (mở dạ dày ra da)
+   - Tùy loại vật liệu (PVC thường khoảng 7 ngày do dễ bị cứng, PU hoặc silicone thì lâu hơn, có thể vài tuần - vài tháng tùy nhà sản xuất)
+   - ASPEN Safe Practices for Enteral Nutrition Therapy: https://aspenjournals.onlinelibrary.wiley.com/doi/10.1177/0148607116673053
+   - Enteral Tube Management: https://www.ncbi.nlm.nih.gov/books/NBK593216/

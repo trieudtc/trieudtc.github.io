@@ -523,4 +523,282 @@
     - Block nhĩ thất độ II: mobitz thường tại nút nhĩ thất. Mobitz II thường ở bó his hoặc mạng Purkinje, tiên lượng kém hơn. 
     - Điều kiện vòng vào lại: 1) Đường dẫn truyền dài (vd cơ tim dãn), 2) hoặc vận tốc dẫn truyền chậm (thiếu máu cơ tim, block, kali máu tăng,..), 3) hoặc thời gian trơ ngắn (thuốc,...). Sách ECG chuyên sâu viết chi tiết hơn. 
     - Nhịp tim chậm ở vận động vận động viện: tim vận động viện thường khỏe và lớn hơn người bình thường, khi nghỉ thể tích nhát bóp tăng làm tăng lượng máu đến tiểu động mạch -> điều hòa giảm nhịp, và cơ chế down regulation giảm số lượng kênh I_f
+** Chap 14 - Tổng quan hệ tuần hoàn: Áp suất, dòng chảy, sức cản
+*** Thành phần hệ tuần hoàn
+    - Động mạch
+    - Tiểu động mạch: Có thành cơ dày khỏe, có thể dãn hoặc co thắt gây đóng hoàn toàn lòng mạch, vai trò kiểm soát lưu lượng máu đến mô
+    - Mao mạch
+    - Tiểu tĩnh mạch
+    - Tĩnh mạch: bể chứa chính cho lượng máu bổ sung. 
+*** Thể tích máu trong các thnàh phần
+    - 84% đại tuần hoàn: 64% tĩnh mạch, 13% động mạch, 7% tiểu động mạch và mao mạch.  
+    - 16% tim và tiểu tuần hoàn.: tim 7%, phổi 9%. 
+*** Các nguyên lý cơ bản của chức năng tuần hoàn
+    1. Dòng máu đến mô được kiểm soát theo nhu cầu của mô: chủ yếu bởi tiểu động mạch
+    2. Cung lượng tim là tổng tất các dòng máu cục bộ tại mô
+    3. Sự điều hòa áp lực động mạch nhìn chung độc lập với việc kiểm soát dòng máu cục bộ hoặc kiểm soát cung lượng tim
+*** Mối quan hệ giữa ap suất, dòng chảy và sức cản
+    - Lưu lượng máu tổng thể trạng thái nghỉ bình thường của người 70kg # 6L-7L/phút. Nam thường lớn hơn nữ 10-20%. -> Cung lượng tim. 
+    - Xu hướng tạo dòng chảy xoáy tăng tỷ lệ thuận với vận tốc dòng máu, đường kính của mạch máu, độ đậm đặc (tỷ trọng) của máu và tỷ lệ nghịch với độ nhớt của máu, theo phương trình sau: $$Re = \frac{v \cdot d \cdot \rho}{\eta}$$. Trong đó $Re$ là số Reynolds. Reynolds 200-400 (mạch máu bình thường) dòng chảy rối ở vị trí chia nhánh. Reynolds >2000 dòng chảy rối ở cả mạch nhẵn và thẳng (đầu ĐM chủ và phổi). 
+*** Huyết áp
+    - 1mmHg = 1.3cm H2O
+*** Sức cản dòng máu
+    - Nếu sự chênh lệch áp suất giữa hai điểm là 1 mm Hg và lưu lượng là 1 mL/giây, sức cản được gọi là 1 đơn vị sức cản ngoại vi, thường được viết tắt là PRU (Peripheral Resistance Unit).
+    - Sức cản đại tuần hoàn # 1 PRU (100mmHg, 100ml/giây). Có thể tăng đến 4 lần và giảm đến 5 lần. 
+    - Sức cản mạch máu phổi # 0.14 PRU (1/7 so với đại tuần hoàn).
+    - Độ dẫn = nghịch đảo sức cản
+    - Độ dẫn của mạch tăng tỷ lệ thuận với lũy thừa bậc bốn của đường kính
+*** Ảnh hưởng của áp suất lên sức cản mạch máu và dòng máu mô
+    - Cơ chế tự điều hòa tại chỗ làm duy trì dòng máu bình thường trong suốt các thay đổi của áp lực động mạch trong khoảng từ xấp xỉ 70 đến 175 mm Hg được gọi là sự tự điều hòa dòng máu (blood flow autoregulation).
 
+** Chap 15 - Tính dãn nở và chức năng của mạch máu
+*** Huyết áp trung bình
+    - Ở nhịp tim thông thường MAP = 60% Systolic + 40% Diastolic
+    - Nhịp tim rất nhanh, thời gian tâm thu xấp xỉ tâm trương MAP # 50% Sys + 50% Dia
+*** Áp lưc tâm nhĩ phải (áp lực tĩnh mạch trung tâm) và áp lực tĩnh mạch ngoại vi
+    - Áp lực tâm nhĩ phải phụ thuộc: (1) khả nange bơm máu khỏi tâm nhĩ phải và tâm thất phải vào phổi, (2) Lưu lượng máu ngoại vi chảy về tâm nhĩ phải. 
+    - Áp lực tâm nhĩ phải bình thường 0mmHg, trị số dưới -3 đến -5 mmHg. Thực tế lâm sàng CVP 2-6mmHg (3-8cmH2O). 
+    - Tại hoặc gần mức của van ba lá, ác yếu tố áp lực trọng trường gây ra bởi những thay đổi tư thế cơ thể của một người khỏe mạnh thông thường không ảnh hưởng đến phép đo áp lực quá 1-2mmHg, Nếu áp lực tại van ba lá tăng nhẹ trên mức bình thường, tâm thất phải sẽ được làm đầy đến một mức độ lớn hơn so với thông thường, khiến tim bơm máu nhanh hơn và do đó làm giảm áp lực tại van ba lá trở lại giá trị trung bình bình thường. Ngược lại, nếu áp lực giảm xuống, tâm thất phải không được làm đầy đầy đủ, sức bơm của nó giảm xuống, và máu ứ lại trong hệ thống tĩnh mạch cho đến khi áp lực tại mức van ba lá một lần nữa tăng lên giá trị bình thường. Nói cách khác, tim hoạt động như một bộ điều hòa phản hồi (feedback regulator) của áp lực tại van ba lá.
+*** Các hồ chứa máu đặc hiệu
+    - Lách: 100ml. Lách loại bỏ các hồng cầu già cỗi. Các tế bào máu đi qua tủy lách trước khi đi vào các xoang tĩnh mạch phải trải qua một sự chèn ép triệt để. Các hồng cầu già cỗi, dễ vỡ không chống chịu được chấn thương cơ học này và bị phá hủy tại lách
+    - Gan: vài trăm ml
+    - Tĩnh mạch lớn trong ổ bụng: 300ml
+    - Đám rối tĩnh mạch dưới da: vài trăm ml
+** Chap 16 - Hệ vi tuần tuần hoàn và bạch huyết
+*** Cấu trúc hệ vi tuần hoàn
+    - Thành của mao mạch được cấu tạo bởi 1 lớp tế bào nội mô
+    - Mỗi động mạch nuôi dưỡng khi đi vào cơ quan phân chia 6 - 8 lần -> tiểu động mạch, có lớp cơ dày, phân chia 2 - 5 lần -> hậu tiểu động mạch (tiểu động mạch tận cùng), chỉ có sợi cơ trơn gián đoạn -> trước khi đến mao mạch có sợi cơ thắt tiền mao mạch -> nhiều mao mạch (não, thận, ...) có tb quanh mạch (pericytes) có protein co thắt và tiết các yếu tố đièu hòa sự phát triển của mao mạch -> tiểu tĩnh mạch lớn hơn nhưng lớp cơ yếu hơn tiểu động mạch
+*** Sự co mạch gây ra dòng máu mao mạch ngắt quãng
+    - Máu thường không chảy liên tục qua các mao mạch mà bật tắt mỗi vài giây - vài phút. (gọi là sự vận mạch)
+    - Điều hòa vận mạch: yếu tố quan trọng nhất là nồng độ oxy mô. 
+*** Gian bào và dịch kẽ
+    - Cấu trúc gian bào gồm 2 loại chính: (1) sợi collagen, cực kỳ chắc và tạo sức bền kéo căng (2) Proteoglycan, gồm 98% acid Hyaluronic và 2% protein, kết hợp với dịch bị bẫy lại gọi là gel mô. 
+*** Hệ bạch huyết
+    - Các mạch bạch huyết có thể mang các protein và các chất có kích thước hạt lớn ra khỏi các khoảng kẽ của mô, vốn là những chất không thể loại bỏ bằng cách hấp thu trực tiếp vào các mao mạch máu.
+*** Các đường bạch huyết của cơ thể
+    - Ống ngực (phần dưới cơ thể và bên trái của đầu, ngực, tay) đổ vào hội lưu TM cảnh trong trái và TM dưới đòn trái
+    - Ống bạch huyết phải (bên phải của đầu, ngực, tay) đổ vào hội lưu TM cảnh trong phải và TM dưới đòn phải
+    - 10% lượng dịch tái hấp thu vào hệ bạch huyết, chứa các chất có phân tử lượng cao (protein), là đường chính hấp thu dinh dưỡng từ đường tiêu hóa, đặc biệt là chất béo. 
+    - Tốc độ dòng bạch huyết # 120mL/giờ (3L/ngày)
+    - Yếu tố quyết định dòng bạch huyết: áp suất dịch kẽ và bơm bạch huyết (thụ động và chủ động)
+** Chap 17 - Kiểm soát tại chỗ và thể dịch đối vói dòng máu mô
+*** Các cơ chế kiểm soát dòng máu tại chỗ
+    - Kiểm soát cấp: vài giây đến vào phút, co giãn cơ tiểu động mạch, tiểu động mạch tận cùng (metarterioles), cơ thắt tiền mao mạch. 
+    - Kiểm soát dài hạn: tăng/giảm kích thước, số lượng các mạch máu cung cấp cho các mô. 
+*** Kiểm soát cấp tính dòng máu tại chỗ
+**** Giảm oxy mô làm tăng dòng dòng máu mô
+     - 2 thuyết chính: thuyết chất giãn mạch và thuyết nhu cầu oxy
+     - Thuyết chất giãn mạch: Vai trò tiềm năng của Adenosine; giảm oxy mô gây tăng thoái giáng ATP -> tăng adenosine. Các chất khác: CO2, các hợp chất adenosine phosphate, histamine, K+, H+.
+     - Thuyết nhu cầu Oxy: Oxy cần để co mạch, thiếu oxy -> giãn mạch
+**** Tự điều hòa dòng máu trong các thay đổi áp lực động mạch
+     - Tăng áp lực -> tăng dòng máu ngay lập tức -> chưa đầy 1 phút, sự tự điều hòa phục hồi dòng máu gần mức bình thường. Gồm cơ chế chuyển hóa và cơ chế cơ trơn mạch máu (myognenic)
+     - Cơ chế chuyển hóa: tăng áp lực -> tăng dòng máu -> tăng oxy, rửa trôi chất giảm mạch -> co mạch. 
+     - Cơ chế cơ trơn mạch máu: Căng giãn đột ngột mạch máu nhỏ -> khử cực cơ trơn gây co mạch (độc lập thần kinh/ hoocmôn), biểu hiện rõ nhất ở tiểu động mạch, ở các mạch khác cũng có, thậm chí mạch bạch huyết. 
+**** Các cơ chế đặc biệt kiểm soát dòng máu cấp tính ở một số mô
+     - Thận: Phản hồi Ống - Cầu thận (tubuloglomerular feedback); Vết đặc (macula densa) cảm ứng dịch đoạn đầu ống lượn xa, tiếp giáp tiểu động mạch đến và đi tại phức hợp cận cầu thận (Juxtaglomerular apparatus). 
+     - Não: Nồng độ CO2, H+, bên cạnh O2, đóng vai trò nổi bật. Cơ chế này rất quan trọng vì mức độ hưng phấn của não phụ thuốc lớn vào nồng độ CO2 lẫn H+. 
+     - Da: liên quan chặt chẽ đến điều hòa nhiệt. Kiểm soát phần lớn bởi hệ thần kinh trung ương qua các dây giao cảm. Ngay cả khi có sự co mạch nghiêm trọng, dòng máu da thưỡng vẫn đủ lớn để đáp ứng nhu cầu chuyển hóa cơ bản của da. 
+**** Yếu tố vận mạch có nguồn gốc từ nội mạc
+     - Nitric oxide (NO): Enzyme nitric oxide synthase nguồn gốc nội mạc (eNOS) tổng hợp NO từ arginine + oxy, hoặc khử nitrate vô cơ. NO bán thải ngắn # 6 giây sau khi phóng thích vào máu. Cơ chế chuyển hóa tại chỗ chủ yếu làm giãn các động mạch rất nhỏ và tiểu động mạch, làm tăng dòng máy vi mạch -> tăng dòng chảy ở mạch máu lớn hơn phía thượng lưu, gây ứng suất cắt (shear stress) lên tb nội mô -> tăng NO. Angiotensin II cũng kích thích tăng NO giúp bảo vệ chống lại tình trạng co mạch quá mức. 
+     - Endothelin: chất co mạch mạnh giải phóng bởi nội mạc bị tổn thương. Có vai trò quan trọng trong cầm máu chấn thương. 
+*** Điều hòa dòng máu dài hạn
+**** Điều hòa bằng cách thay đổi mật độ mạch máu mô
+**** Vai trò của Oxy trong điều hòa dài hạn
+     - VD: trẻ sinh non trong lồng ấp thừa oxy có thể gây ngừng trệ sự tăng trưởng mạch máu mới ở võng mạc, khi đưa ra ngoài - sự sụt giảm oxy làm bùng phát tăng sinh mạch máu mới, đôi khi lan cả vào dịch kính gây mùa lòa (bệnh xơ hóa sau thủy tinh thể - retrolental fibroplasia). 
+**** Vai trò của các yêu tố tăng trưởng mạch máu
+     - nhiều yếu tố, trong đó 4 yếu tố được mô tả rõ ràng nhất: (1) yếu tố tăng trường nội mô mạch máu VEGF, (2) yếu tố tăng trưởng nguyên bào sợi FGF, (3) yếu tố tăng trưởng nguồn gốc tiểu cầu PDGF, (4) angiogenin
+     - Thiếu oxy mô -> yếu tố tăng trưởng mạch máu -> mạch mới đâm chồi phát triển theo hướng độ dốc nồng độ. Ống này kết nối với ống khác, qua đó máu lưu thông, nếu dòng đủ lớn tb cơ trơn sẽ xâm nhập vào thành mạch. 
+**** Mật độ mạch máu được quyết định bởi nhu cầu tối đa, KHÔNG phải nhu cầu trung bình
+**** Tái cấu trúc mạch máu 
+     - [[./img/taiCauTrucMachMau.jpg]]
+*** Kiểm soát thể dịch đối với hệ tuần hoàn
+**** Các chất co mạch
+     - Norepinephrine > epinephrine (còn giãn mạch nhẹ, vd mạch vành)
+     - Kích thích giao cảm -> tận cùng thần kinh tiết norepinephrine, tủy thượng thận tiết norepinephrine và epinephrine. 
+     - Angiotensin II: co mạch mạnh các tiểu động mạch nhỏ.
+     - Vasopressin: còn gọi là hormone chống bài niệu - ADH. Co mạch mạnh hơn cả Angiotensin II.
+**** Các chất giãn mạch
+     - Bradykinin. 
+     - Histamin: từ dưỡng bào (mast cells) và bạch cầu ái kiềm (Basophils)
+**** Ion và các yếu tố hóa học khác
+     - Calci nội bào: co mạch
+     - Kali: mức tăng trong phạm vi sinh lý gây giãn mạch (ức chế co cơ trơn). 
+     - Magne: tăng gây giãn mạch (ức chế co cơ trơn)
+     - H+: tăng (giảm PH, acid) gây giãn tiểu động mạch.
+     - Acetate, citrate: tăng gây giãn mạch nhẹ
+     - CO2: giãn mạch vừa ở các mô, giãn mạch rõ rệt ở não. Ngược lại, CO2 trong máu tác động trung tâm vận mạch gây kích thích giao cảm co mạch mạnh trên toàn cơ thể.
+** Chap 18 - Điều hóa tuần hoàn bằng cơ chế thần kinh và Kiểm soát nhanh áp lực động mạch
+*** Điều hòa tuần hoàn bằng cơ chế thần kinh
+**** Hệ thần kinh tự chủ
+     - Giải phẫu: tủy sống -> dây tk gai sống ngực và 1-2 dây tk gai sống thắt lưng đầu tiên -> chuỗi hạch giao cảm 2 bên cột sống -> thông qua dây thần kinh giao cảm cụ thể (mạch máu tạng và tim) và đi vào các phần ngoại vi của các dây thần kinh gai sống (hệ mạch máu ngoại vi)
+     - Chi phối giao cảm cho mạch máu: tất cả mạch máu, trừ mao mạch, đều được chi phối thần kinh. Tác dụng co mạch giao cảm mạnh ở thận, ruột, lách và da, ít hơn ở cơ vân, cơ tim, não. 
+     - Trung tâm vận mạch: Nằm đối xứng 2 bên, chủ yếu ở chất lưới hành não và 1/3 dưới cầu não. Trung tâm này truyền các xung động phó giao cảm qua tk phế vị đến tim và các xung động giao cảm qua tủy sống đến ngoại vi. 
+     - Các vùng chính của trung tâm vận mạch: 
+       + Vùng co mạch: nằm đối xứng 2 bên ở phần trên hành não, phần trước bên. 
+       + Vùng giãn mạch: nằm đối xứng 2 bên ở phần dưới hành não, phần trước bên, có các sợ neuron hướng lên vùng co mạch, ức chế vùng co mạch gây giãn mạch. 
+       + Vùng cảm giác (Sensory area): nằm đối xứng 2 bên ở nhân bó đơn độc, phần sau bên của hành não và cầu não dưới. Vùng này nhận các tín hiệu từ dây phế vị (X) và dây thiệt hầu (IX) -> tín hiệu đầu ra kiểm soát vùng co mạch và vùng giãn mạch. 
+     - Mạch máu co bán phần liên tục do trương lực giao cảm: Bình thường, vùng co mạch phát xung liên tục khoảng 0.5 - 2 xung/giây tạo trương lực giao cảm.
+     - Norepinephrine là chất dẫn truyền thần kinh co mạch giao cảm: chất được được bài tiết tại đầu tận dây thần kinh co mạch hầu như hoàn toàn là norepinephrine, tác động lên thụ thể alpha. 
+     - Tủy thượng thận: Các xung động giao cảm được truyền đến tủy thượng thận cùng lúc với các mạch máu -> tiết epinephrine và norepinephrine. Epinephrine có thể gây giãn mạch ở một vài mô vì kích thích thụ thể beta. 
+     - Hệ giãn mạch giao cảm: tác dụng giãn mạch được cho là epinephrine kích thích thụ thể beta ở mạch máu cơ vân. 
+     - Ngất phế vị (Vasovagal Syncope): hệ giãn mạch của cơ hoạt hóa kết hợp trung tâm ức chế tim của dây phế vị gây nhịp chậm và hạ huyết áp. 
+**** Vai trò của hệ thần kinh trong kiểm soát nhanh áp lực động mạch
+     - Kiểm soát bằng cơ chế thần kinh là cơ chế điều hòa áp lưch động mạch nhanh nhất (vài giây đến vài chục giây). 3 thay đổi lớn: co tiểu động mạch + co tĩnh mạch và mạch máu lớn + tăng nhịp và co bóp cơ tim. 
+*** Các cơ chế phản xạ để duy trì áp lực động mạch bình thường
+**** Thụ thể áp lực (baroreceptor reflex)
+     - Nhiều ở xoang cảnh -> dây thần kinh Hering nhỏ -> dây thiệt hầu (IX) -> nhân bó đơn độc; và quai động mạch chủ -> dây phế vị (X) -> nhân bó đơn độc. 
+     - Thụ thể áp lực làm giảm thiểu thay đổi huyết áp do tư thế. 
+     - Ít có vai trò trong kiểm soát huyết áp lâu dài do có xu hướng tái thiết lâp trong vòng 1 - 2 ngay về mức áp lực mà chúng tiếp xúc. 
+**** Thụ thể hóa học (chemoreceptor reflex)
+     - 2 thể cảnh ở chỗ chia đôi động mạch cảnh chung. 3 thể động mạch chủ. Nhạy cảm với giảm Oxy, tăng CO2, tăng H+. Chỉ nhạy cảm với mức áp lực động mạch xuống thấp (<80mmHg), giúp ngăn chặn sự sụt giảm thêm của áp lực độc mạch.
+**** Phản xạ tâm nhĩ và động mạch phổi
+     - Tâm nhĩ và động mạch phổi có các thụ thể áp lực thấp
+     - Tăng áp lực tâm nhĩ -> tăng tần số tim (phản xạ Bainbridge qua tK X+ căng giãn nút xoang)
+**** Phản xạ tâm nhĩ hoạt hóa thận - phản xạ thể tích
+     - Giảm ADH, tăng ANP
+*** Phản ứng thiếu máu cục bộ thần kinh trung ương (CNS ischemic response)
+    - Hầu hết sự kiểm soát bằng cơ chế thần kinh đối với huyết áp được thực hiện bởi các phản xạ khởi phát từ các thụ thể áp lực, thụ thể hóa học và thụ thể áp lực thấp, tất cả các thụ thể này đều nằm ở hệ tuần hoàn ngoại vi bên ngoài não. 
+    - Khi lưu lượng máu đến trung tâm vận mạch ở phần dưới thân não bị giảm sút nghiêm trọng đến mức gây ra tình trạng thiếu hụt dinh dưỡng -> kích thích mạnh làm tăng áp lực động mạch lên mức cao nhất mà tim có khả năng bơm. 
+    - Nó đôi khi được gọi là cơ chế kiểm soát áp lực cứu cánh cuối cùng (last-ditch stand pressure control mechanism). Chỉ hoạt động ở có ý nghĩa ở mức huyết áp rất thấp. 
+    - Phản ứng Cushing đối với sự tăng áp lực xung quanh não: là dạng đặc biệt của phả ức thiêý máu cục bộ CNS, do gia tăng áp lực dịch não tủy trong vòm sọ -> thiếu máu CNS. 
+** Chap 19 - Vai trò của thận trong kiểm soát dài hạn tăng huyết áp
+*** Hệ thống dịch thể - thận trong kiểm soát huyết áp
+    - Là cơ chế nền tảng để kiểm soát huyết áp dài hạn. 
+    - Cơ chế Dịch cơ thể – Thận cung cấp Độ khuếch đại Phản hồi gần như Vô hạn trong Kiểm soát Huyết áp Động mạch Dài hạn (near-infinite feedback gain principle)
+*** Hai yếu tố quyết định cốt lõi của Huyết áp động mạch dài hạn
+    - (1) Sự dịch chuyển mức áp lực của đường cong lượng muối và nước xuất từ thận. 
+    - (2) Mức độ muối và nước nhập vào.
+*** Đường cong Lượng dịch xuất từ Thận Mạn tính Dốc hơn Đường cong Cấp tính
+    - Tác động mạnh mẽ của sự gia tăng mạn tính huyết áp động mạch lên lượng nước tiểu xuất xảy ra là do áp lực tăng cao không chỉ gây ra các tác động huyết động trực tiếp lên thận để tăng bài tiết, mà còn gây ra các tác động gián tiếp thông qua trung gian của các thay đổi thần kinh và nội tiết. 
+    - Nhiều người được gọi là không nhạy cảm với muối (salt-insensitive) vì những biến động lớn trong lượng muối nhập vào không làm thay đổi huyết áp quá vài mm Hg.
+    - Mặc dù hầu hết những người trẻ tuổi, khỏe mạnh có thể thích ứng với một phạm vi rộng lượng natri nhập vào trong vài ngày hoặc vài tuần với những thay đổi tối thiểu về huyết áp động mạch, một số cá thể có thể nhạy cảm với muối (salt-sensitive), với một đường cong lượng dịch xuất từ thận bị giảm độ dốc tương tự như đường cong cấp tính.
+*** Các yếu tố khiến huyết áp trở nên nhạy cảm với muối
+    - Mất Nephron có chức năng do tổn thương thận (hoặc già đi, sau 50 - 60 tuổi)
+    - Hình thành quá mức hormone chống thải Natri như Angiotensin II hoặc Aldosterone.
+    - Bất thường của hệ Renin-angiotensin-aldosterone
+    - Thuốc ức chế hệ Renin-angiotensin-aldosterone. Do đó việc giảm lượng muối nhập vào nhìn chung mang lại sự giảm huyết áp lớn hơn nhiều ở những bệnh nhân sử dung thuốc ức chế hệ Renin-angiotensin-aldosterone. 
+    - Rl di truyền. VD: HC Liddle làm tăng hoạt động của kênh natri biểu mô (ENaC) ở ống lượn xa và ống góp. 
+    - Có bằng chứng cho thấy lượng muối nhập vào ở mức cao kéo dài trong nhiều năm thực sự có thể gây tổn thương thận và cuối cùng khiến huyết áp trở nên nhạy cảm với muối hơn. 
+*** Tăng sức cản ngoại vi toàn phần không làm tăng huyết áp dài hạn nếu chức năng thận và lượng dịch nhập không thay đổi
+    - Mặc dù những sự gia tăng sức cản mạch máu ngoài thận không có vẻ làm tăng huyết áp động mạch mạn tính, nhưng tình trạng tăng sức cản ngoại vi toàn phần thường đi kèm với tăng sức cản mạch máu thận. Sự tăng sức cản mạch máu nội thận có thể làm thay đổi chức năng thận và gây tăng huyết áp bằng cách dịch chuyển đường cong chức năng thận sang một mức áp lực cao hơn. 
+*** Tăng huyết áp mạn tính do suy giảm chức năng thận
+**** Tăng huyết áp do quá tải thể tích
+    - Tăng huyết áp do quá tải thể tích thường xảy ra qua hai giai đoạn tuần tự. Giai đoạn đầu là hệ quả của việc tăng thể tích dịch, gây tăng cung lượng tim và tăng huyết áp (nhưng sức cản ngoại vi giảm phản xạ của thụ thể áp lực). Giai đoạn thứ hai trong tăng huyết áp do quá tải thể tích được đặc trưng bởi huyết áp cao và sức cản ngoại vi toàn phần cao (thụ thể áp lực tái thích nghi (reset) và cơ chế điều hòa dòng máu dài hạn), nhưng cung lượng tim lại trở về rất gần mức bình thường đến nỗi các kỹ thuật đo lường thông thường thường không thể phát hiện được một cung lượng tim tăng cao bất thường. Như vậy, tình trạng tăng sức cản ngoại vi toàn phần trong tăng huyết áp do quá tải thể tích xuất hiện sau khi tăng huyết áp đã hình thành và là hệ quả thứ phát của tăng huyết áp hơn là nguyên nhân gây ra tăng huyết áp.
+**** Tăng huyết áp do Quá mức Aldosterone
+     - Aldosterone làm tăng tốc độ tái hấp thu muối và nước ở ống thận -> tăng thể tích máu, thể tích dịch ngoại bào và huyết áp động mạch. Nếu lượng muối nhập đồng thời tăng lên càng làm trầm trọng hơn. Nếu kéo dài THA gây các tổn thương bệnh học tại thận khiến thận giữ muối và nước nhièu hơn nữa, gây tác dụng cộng hưởng. 
+     - Trong giai đoạn đầu của tăng huyết áp do aldosterone, cung lượng tim thường tăng lên; nhưng trong các giai đoạn muộn hơn, cung lượng tim nhìn chung sẽ trở lại mức gần như bình thường trong khi sức cản ngoại vi toàn phần tăng lên một cách thứ phát, tương tự như cơ chế đã được giải thích ở phần trước đối với tăng huyết áp do quá tải thể tích nguyên phát.
+*** Vai trò của hệ Renin-Angiotensin trong kiểm soát huyết á động mạch
+**** Các thành phần của hệ Renin-Angiotensin
+     - Renin được tổng hợp và trữ trong các tb cạnh cầu thận, là các tb cơ trơn biến đổi, chủ yếu nằm ở thành động mạch đến ngay trước khi vào cầu thận. 
+     - Khi HA giảm, renin được giải phóng qua 3 cơ chế chính: 
+       + (1) thụ thể áp lực tại các tb cạnh cầu thận
+       + Giảm natri tại vết đặc (macula densa) ở phần đầu ống lượn xa
+       + Tăng hoạt động giao cảm kích thích thụ thể beta tại tb cạnh cầu thận. Kích thích giao cảm cũng hoạt hóa thụ thể alpha làm tăng tái hấp thu natri và giảm mức lọc cầu thận trong trường hợp kích thích mạnh. 
+     - Renin vào máu (30 - 60 phút), hoạt hóa angiotensinogen -> angiotensin I có hoạt tính co mạch nhẹ -> angiotensin II (nhờ men chuyển ở  tb nội mô mạch máu phổi, và một số mô khác), có hoạt tính co mạch mạnh, chủ yếu là tiểu động mạch, ít hơn ở tĩnh mạch. Còn trực tiếp làm giữ muối và nước ở thận và gián tiếp qua kích thích tiết aldosteron (một trong những chất kích thích mạnh mẽ nhất đối với sự bài tiết aldosterone).
+**** Tốc độ và cường độ của đáp ứng co mạch đối với hệ Renin-Angiotensin
+     - Hệ thống renin-angiotensin cần tới 20 phút để hoạt động hoàn toàn. chậm hơn phản xạ thần kinh và hệ norepinephrine-epinephrine giao cảm. 
+**** Tăng huyết áp Goldbatt (hẹp động mạch thận)
+**** Tăng huyết áp do các bệnh lý tại thận gây tiết renin mạn tính
+     - Các tổn thương rải rác ở 1 hoặc 2 thận thiếu máu cục bộ rải rác do co mạch hoặc nhồi máu gây tiết renin khiến nhu mô còn lại giữ muối nước. Một trong những nguyên nhân phổ biến nhất gây tăng huyết áp do thận, đặc biệt là ở những người lớn tuổi, chính là bệnh lý thiếu máu cục bộ thận rải rác này.
+**** Tăng huyết áp do kết hợp quá tải thể tích và co mạch
+     - Hẹp eo động mạch chủ, gây huyết áp nửa trên cơ thể cao hơn 40-60% so với nửa dưới cơ thể, tuy nhiên dòng máu ở nửa trên và nửa dưới cơ thể vẫn ở mức bình thường - do cơ chế điều chỉnh dòng máu dài hạn tại chỗ. Cơ chế tăng huyết áp giống với tăng huyết áp Goldbatt
+     - Tiền sản giật (preeclampsia) Có lẽ do thiêý máu cục bộ bánh nhau gây giải phóng các yếu tố độc hại -> rối loạn chức năng nội mô mạch máu -> giải NO, các chất giãn mạch. Một cơ chế khác là sự dày lên của màng lọc cầu thận (có thể do miễn dịch) -> giảm độ lọc cầu thận -> tăng huyết áp để duy trì lượng nước tiểu bình thường. Những bệnh nhân này dễ nhạy cảm với muối. 
+     - Tăng huyết áp do nguyên nhân thần kinh: Hệ thần kinh giao cảm cũng đóng một vai trò quan trọng trong một số thể tăng huyết áp mạn tính, phần lớn là do sự hoạt hóa các dây thần kinh giao cảm thận. Ví dụ, việc tăng cân quá mức và béo phì thường dẫn đến sự hoạt hóa hệ thần kinh giao cảm, đến lượt nó kích thích các dây thần kinh giao cảm thận, làm suy giảm hiện tượng thải natri do áp lực tại thận và gây tăng huyết áp mạn tính. 
+*** Tóm tắt đa hệ thống tích hợp trong điều hòa huyết áp động mạch
+    - Các đáp ứng kiểm soát xấp xỉ tức thì (vài giây và vài phút) và dài hạn (vài giờ và vài ngày), được biểu thị dưới dạng độ khuếch đại phản hồi (feedback gain), của tám cơ chế kiểm soát huyết áp động mạch. Các cơ chế này có thể được chia thành ba nhóm:
+      + Nhóm phản ứng nhanh chóng, trong vòng vài giây hoặc vài phút. (1) cơ chế phản hồi của thụ thể áp lực; (2) cơ chế thiếu máu cục bộ hệ thần kinh trung ương; và (3) cơ chế thụ thể hóa học.
+      + Nhóm đáp ứng trong một khoảng thời gian trung hạn—nghĩa là vài phút hoặc vài giờ. (1) cơ chế co mạch của hệ renin-angiotensin; (2) hiện tượng giãn do áp lực (stress relaxation) của hệ mạch máu; và (3) sự dịch chuyển dịch qua thành mao mạch mô vào và ra khỏi hệ tuần hoàn để tái điều chỉnh thể tích máu khi cần thiết.
+      + Nhóm cung cấp sự điều hòa huyết áp động mạch dài hạn trong nhiều ngày, nhiều tháng và nhiều năm.
+    - [[./img/coChePhoihopDieuHoaHuyetAp.jpg]]
+** Chap 20 - Cung lượng tim, thể tích máu về tim và Sự điều hòa
+*** Tổng quan
+    - Lưu lượng máu về tim và cung lượng tim bắt buộc phải bằng nhau, trừ một vài chu chuyển tim khi máu tạm thời được dự trữ lại hoặc tống ra khỏi tim và phổi. 
+*** Giá trị bình thường
+    - Nam trẻ 70kg, cung lượng tim # 5.6 L/phút. Phụ nữ thấp hơn # 15%, khoảng 4.9L/phút. 
+    - Chỉ số tim: # 3L/phút/m2
+*** Điều hòa cung lượng tim
+**** Điều hòa cung lượng tim bằng lưu lượng máu về tim 
+    - Cơ chế Frank-Starling: máu về tim tăng, căng thành buồng tim, tim bóp mạnh hơn. 
+    - Căng giãn nút xoang -> tăng nhịp 10 - 15%. 
+    - Căng giãn nhĩ phải -> phản xạ Bainbridge, đi qua trung tâm vận mạch quay trở lại tim qua các dây giao cảm và dây phế vị -> tăng tần số tim. 
+    - Dưới điều kiện bình thường không stress, cung lượng tim quyết định chủ yếu bởi các yếu tố ngoại biên. Nếu lượng máu trở về vượt quá khả năng bơm của tim thì chính tim sẽ trở thành yếu tố giớn hạn quyết định lưu lượng tim. 
+**** Cung lượng tim là tổng tất cả dòng máu mô
+**** Cung lượng tim tỷ lệ nghịch với tổng kháng lực ngoại biên khi huyết áp không đổi
+    - BP(MAP) ~ CO x SVR
+**** Các giới hạn của cung lượng tim
+    - Tim bình thường, hoạt động mà không có bất cứ kích thích đặc biệt nào, có thể bơm một lượng máu về tim tối đa cao gấp khoảng 2.5 lần. 
+    - [[./img/cardiacOutputCurves.jpg]]
+**** Các yếu tố gây ra tình trạng tim siêu hiệu quả
+    - Kích thích thần kinh giao cảm và ức chế phó giao cảm
+    - Phì đại cơ tim
+**** Các yếu tố làm tim kém hiệu quả
+    - THA, Ức chế thần kinh, RL nhịp, bệnh van tim, ....
+**** Điều hòa lưu lượng tim bởi hệ thần kinh
+    - Trong quá trình vận động: tăng nhu cầu chuyển hóa -> giãn tiểu động mạch -> giảm kháng lực ngoại biên. Hệ thần kinh bù trừ lập tức -> co tĩnh mạch (co tiểu động mạch nhưng thường thua giãn tại chỗ, động mạch lớn co ít vì chủ yếu là sợi elastin tạo tính đệm đàn hồi, cơ trơn ít vai trò), tăng nhịp, tăng co bóp -> tăng cung lượng tim. Huyết áp được duy trì hoặc tăng thêm. SVR giảm x CO tăng cao -> MAP bình thường hoặc tăng. 
+**** Cung lượng tim tăng hoặc giảm bệnh lý
+    - Tăng cung lượng tim do giảm kháng lực ngoại biên
+      + Beriberi: Thiếu Vit B1 gây giảm khả năng sử dụng một số chất dinh dưỡng tế bào của các mô -> cơ chế điều hòa lưu lượng máu mô tại chỗ gây ra hiện tượng giãn mạch ngoại biên bù trừ rõ rệt. 
+      + Thông động tĩnh mạch: giảm tổng kháng lực ngoại biên. Cung lượng tim tăng nhưng phần lớn không qua mô. 
+      + Cường giáp: Tăng chuyển hóa của hầu hết các mô trong cơ thể. 
+      + Thiếu máu: giảm độ nhớt của máu và cung cấp oxy cho mô gây giãn mạch tại chỗ. 
+    - Cung lượng tim thấp: Do giảm hiệu quả bơm của tim, và các bất thường làm giảm venous return. 
+      + Do tim: (1) Bệnh mạch vành. (2) Bệnh van tim. (3) Viêm cơ tim. (4) Chèn ép tim. (5) Rối loạn chuyển hóa của tim. 
+      + Do giảm venous return: (1) Giảm thế tích máu. (2) Giãn tĩnh mạch cấp. (3) Tắc nghẽn mạch máu lớn. (4) Giảm khối lượng cơ. (5) Giảm tốc độ chuyển hóa mô: bất động, suy giáp. 
+*** Phân tích đường cong điều hòa cung lượng tim (cardiac output curves + venous return curves)
+**** Đường cong cung lượng tim và ảnh hưởng của áp lực ngoài tim
+     - [[./img/intrapleuralPressureAndCOCurves.jpg]]
+     - Đường cong cung lượng tim là kết quả của: (1) Áp lực ngoài tim và (2) hiệu suất bơm máu của tim
+**** Đường cong Venous return
+     - 3 yếu tố ảnh hường: (1) áp lực nhĩ phải, (2) mean systemic filling pressure - áp lực trong hệ thống tuần hoàn lớn khi tất cả dòng máu ngừng lại, (3) Sức cản dòng máu giữa mạch máu ngoại biên và nhĩ phải (quyết định độ dốc của đường cong hồi lưu tĩnh mạch). 
+     - Áp lực nhĩ phải tăng làm giảm lưu lượng máu về cho đến mức = 0 khi áp lực nhĩ phải bằng mean systemic filling pressure. Áp lực nhĩ phải giảm làm tăng lưu lượng máu về cho đến mức tối đa khi các thành tĩnh mạch xẹp xuống tạo nên đường cao nguyên.
+     - [[./img/venousReturnCurve.jpg]]
+**** Ảnh hưởng của giao cảm tới cung lượng tim
+     - [[./img/sympathicAndCO.jpg]]
+** Chap 21 - Lưu lượng máu cơ vân, Cung lượng tim và Tuần hoàn vành
+*** Kiểm soát lưu lượng máu cơ vân
+    - Các yếu tố giãn mạch khi hoạt động cơ vân: Giảm oxy, ion kali, ATP, acid lactic, CO2. 
+    - Có 3 hiện tượng chính xảy ra trong quá trình gắng sức: Kích hoạt hệ giao cảm, tăng huyết áp, và tăng cung lượng tim.
+    - Đường cong lưu lượng khi gắng sức: [[./img/exertionAndCO.jpg]]
+*** Tuần hoàn vành
+**** Giải phẫu
+     - Máu tĩnh mạch vành từ tâm thất trái chủ yếu về xoang vành -> nhĩ phải
+     - Máu từ tĩnh mạch vành từ tâm thất phải chủ yếu về các tĩnh mạch trước tim nhỏ -> tâm nhĩ phải, không qua xoang vành. 
+     - Một lượng rất nhỏ qua các tĩnh mạch Thebesian vi thể đổ trực tiếp vào buồng tim. 
+**** Kiểm soát lưu lượng máu vành
+     - Chuyển hóa tại chỗ là yếu tố kiểm soát chính (nhu cầu oxy, adenosin, các hợp chất adenosin phosphate, kali, H+, CO2, prostaglandin, NO). 
+     - Kiểm soát thần kinh: 
+       + sự phân bố phó giao cảm (phế vị) đến mạch vành không lớn lắm. Acetylcholine có tác dụng giãn mạch trực tiếp. 
+       + Giao cảm: thụ thể alpha co mạch, thụ thể beta giãn mạch. Mạch vành ngoại tâm mạch có ưu thế thụ thể alpha, mạch vành trong cơ có ưu thế thụ thể beta. Do đó kích thích giao cảm có thể gây co thắt hoặc giãn vành nhẹ, nhưng thường là co thắt.
+**** Các điểm đặc biệt của chuyển hóa cơ tim
+     - Khi nghỉ, cơ tim tiêu thụ acid béo nhiều hơn carbohydrate để tạo năng lượng (70%)
+     - Khi thiếu oxy, đường phân yếm khí để tạo năng lượng -> acid lactic -> đau ngực. 
+     - Thiếu máu cục bộ vành, ATP -> ADP -> AMP -> Adenosine. Adenosin khuếch tán từ tế bào cơ tim vào máu. Trong khoảng 30 phút, khoảng một nửa  lượng adenine base bị mất khỏi các tb bị tổn thương, bù đắp rất chậm qua quá trình tổng hợp adenine mới với tốc độ 2%/giờ. Do đó thiếu máu cục bộ nghiêm trọng kéo dài trên 30 phút có thể đã quá muộn để ngăn tổn thương và hoại tử cơ tim - cho dù có tái thông. 
+**** Tuần hoàn bàng hệ
+     - Khi có tắc nghẽn đột ngột, các vòng nối nhỏ mở ra trong vài giây, đường kính các mạch bàng hệ không tăng thêm trong 8 - 24 giờ, lưu lượng bàng hệ tăng gấp đôi trong ngày thứ 2 hoặc 3, và đạt đến lưu lượng vành bình thường trong vòng khoảng 1 tháng. 
+**** Nhồi máu cơ tim
+     - Đau thắt ngực có thể do acid lactic và các sp chuyển hóa gây kích thích đầu tận tk, lan tay cổ do bào thai tim có cùng nguồn gốc với vùng này, do đó nhận chung các sợi tk đau cùng đoạn tủy sống 
+     - Nhồi máu > 40% thất trái hầu như luôn gây ra sốc tim. 
+     - Rung thất: 2 giai đoạn đặc biệt nguy hiểm
+       + Giai đoạn đầu tiên: trong vòng 10 phút sau nhồi máu
+       + Sau đó một khoảng thời gian ngắn tương đối an toàn
+       + Giai đoạn 2: bắt đầu 1 giờ sau đó và kéo dài vài giờ
+       + Ít có nguy cơ rung tim hơn sau vài ngày. 
+       + 4 yêu tố gây: nồng độ kali ngoại bào cao quanh cơ tim tổn thương, dòng điện tổn thương (injury current), phản xạ giao cảm, dãn cơ tim dễ tạo vòng vào lại. 
+     - Nghỉ ngơi tuyệt đối rất quan trọng trong nhồi máu cơ tim: hiện tượng cướp máu mạch vành do các mạch máu vùng cơ lành dãn ra khi gắng sức cướp máu từ các bàng hệ nhỏ cho cơ tim tổn thương. 
+** Chap 22 - Suy tim
+*** Nguyên nhân suy tim
+    1. Tổn thương cơ tim: thiếu máu cơ tim, viêm cơ tim, hóa trị, rượu
+    2. Tăng hậu gánh: THA, hẹp chủ
+    3. Tăng tiền gánh: Shunt, hở van
+    4. RL nhịp: nhịp nhanh
+    5. Rối loạn chuyển hóa: thiếu máu, DTD, béo phì
+    6. Bệnh tự miễn
+    7. Bệnh tim bẩnh sinh
+    8. Bệnh thâm nhiễm cơ tim: amyloid, sarcoid
+*** Các thay đổi sau suy tim cấp do nhồi máo
+    - [[./img/CO_AfterMi.jpg]]
+*** Điều trị suy tim mất bù
+    - Thuốc tăng co bóp: 
+      + digitalis dùng cho người khỏe mạnh thì ít có tác động tăng co bóp, tuy nhiên dùng cho người suy tim có thể tăng cường bộ cơ tim từ 50 -100%. Cơ chế: ức chế men Na-K-ATPase làm tăng nồng độ natri nội bào, kéo theo làm chậm bơn Na-Ca exchange. Ở cơ tim bị suy, lưới nội cơ chất không giải phóng đủ ca, lượng Ca bổ sung này giúp tăng co bóp cơ tim. 
+      + Milirinone: ức chế phosphodiesterase III, hoạt động trong lưới nội chất, ngăn phân hủy cAMP, chất này phosphoryl hóa các kênh canxi và làm tăng sự sẵn có của Ca tại sarcomere
+      + Dobutamin: kịch thích thụ thể beta 1
