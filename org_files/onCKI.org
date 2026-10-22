@@ -799,6 +799,28 @@
     - [[./img/CO_AfterMi.jpg]]
 *** Điều trị suy tim mất bù
     - Thuốc tăng co bóp: 
-      + digitalis dùng cho người khỏe mạnh thì ít có tác động tăng co bóp, tuy nhiên dùng cho người suy tim có thể tăng cường bộ cơ tim từ 50 -100%. Cơ chế: ức chế men Na-K-ATPase làm tăng nồng độ natri nội bào, kéo theo làm chậm bơn Na-Ca exchange. Ở cơ tim bị suy, lưới nội cơ chất không giải phóng đủ ca, lượng Ca bổ sung này giúp tăng co bóp cơ tim. 
+      + digitalis dùng cho người khỏe mạnh thì ít có tác động tăng co bóp, tuy nhiên dùng cho người suy tim có thể tăng cường bộ cơ tim từ 50 -100%. Cơ chế: ức chế men Na-K-ATPase làm tăng nồng độ natri nội bào, kéo theo làm chậm bơn Na-Ca exchange. Ở cơ tim bị suy, lưới nội cơ chất không giải phóng đủ ca, lượng Ca bổ sung này giúp tăng co bóp cơ tim. Digitalis còn có tác dụng lợi niệu. 
       + Milirinone: ức chế phosphodiesterase III, hoạt động trong lưới nội chất, ngăn phân hủy cAMP, chất này phosphoryl hóa các kênh canxi và làm tăng sự sẵn có của Ca tại sarcomere
       + Dobutamin: kịch thích thụ thể beta 1
+*** Sốc tim
+    - Thông thường SBP phải giảm xuống dưới khoảng 45mmHg thì sự suy sụp cơ tim mới khởi phát. Tuy nhiên, khi có sẵn một nhánh động mạch vành lớn bị tắc nghẽn, quá trình suy sụp bắt đầu ngay khi áp lực động mạch vành giảm xuống dưới 80-90 mmHg. /Vì lý do này, trong việc điều trị nhồi máu cơ tim, việc ngăn chặn ngay cả những khoảng thời gian ngắn bị tụt huyết áp là cực kỳ quan trọng./
+*** Cơ chế giữ dịch trong suy tim mạn
+    1. Giảm độ lọc cầu thận: giảm huyết áp động mạch và co tiểu động mạch đến do giao cảm. 
+    2. Hoạt hóa renin-angiotensin, tăng tái hấp thu nước và muối bởi ống thận. 
+    3. Tăng Aldosterone: Kali tăng là một trong những kích thích mạnh tiết Aldosterone. 
+    4. ADH
+    5. Hoạt hóa hệ giao cảm: co tiểu động mạch đến, kích thích thụ thể alpha trên tb biểu mô ống thận gây tái hấp thu muối-nước, kích thích giải phóng renin, kích thích giải phóng ADH từ tuyến yên sau. 
+*** Suy tim cung lượng cao
+    - Thông động tĩnh mạch: Tim bị quá tải do lượng hồi lưu tĩnh mạch dư thừa
+    - Beriberi (hồi lưu tĩnh mạch tăng do sức cản hệ thống giảm do giãn mạch, khả năng bơm của tim giảm). 
+** Chap 23 - Van tim và tiếng tim; Tim bẩm sinh
+*** Tiếng tim
+    - T1: 
+    - T2: 
+    - T3: 1/3 giữa tâm trương, do máu dội thành tim căng. có thể ở người trẻ; người lớn tuổi suy tim
+    - T4: nhĩ co, cơ chế tương tự T3, cường độ và tần số rất thấp.
+*** Tim bẩm sinh
+    - Có 3 loại dị tật chính: 
+      1. Hẹp: hẹp eo động mạch chủ
+      2. Thông trái - phải: Còn ống động mạch (đóng lại do nồng độ oxy cao gây co thắt cơ trơn) - PDA thường không tím cho đến giai đoạn sau. 
+      3. Thông phải - trái: Tứ chứng Fallot
