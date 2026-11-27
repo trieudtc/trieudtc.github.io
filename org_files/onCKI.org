@@ -823,4 +823,275 @@
     - Có 3 loại dị tật chính: 
       1. Hẹp: hẹp eo động mạch chủ
       2. Thông trái - phải: Còn ống động mạch (đóng lại do nồng độ oxy cao gây co thắt cơ trơn) - PDA thường không tím cho đến giai đoạn sau. 
-      3. Thông phải - trái: Tứ chứng Fallot
+      3. Thông phải - trái: Tứ chứng Fallot (Động mạch chủ xuất phát từ thất phải hoặc cưỡi ngựa vách liên thất, thông liên thất, hẹp động mạch phổi, phì đại thất phải)
+*** Phì đại tim trong bệnh van tim và tim bẩm sinh
+    - Phì đại là cơ chế giúp tim thích nghi với khối lượng công việc tăng thêm. 
+    - Phì đại đại sinh lý thường quan sát ở các vận động viên và sẽ thoái triển khi ngừng tập luyện.
+    - Tác hại của giai đoạn muộn phì đại: Có thể dẫn đến suy tim, lý do là 1/ hệ thống máu vành thường không phát triển tương xứng với mức tăng khối lượng cơ tim; 2/ xơ hóa thường xảy ra đặc biệt dưới nội tâm mạc - lưu lượng vành kém. Do đó đau thắt ngực thường đi kèm với phì đại cơ tim. Phì đại cũng làm tăng nguy cơ rối loạn nhịp (đột tử do rung thất). 
+** Chap 24 - Sốc tuần hoàn và điều trị sốc tuần hoàn
+*** Phân loại sốc
+    1. Sốc tim
+    2. Sốc giảm thể tích
+    3. Sốc phân bố
+    4. Sốc tắc nghẽn
+*** Sốc giảm thể tích do xuất huyết
+    - Khoảng 10% máu mất mà không ảnh hưởng BP và CO. Nhưng CO bắt đầu giảm trước. 
+    - Khoảng 20% máu mất thì BP bắt đầu giảm
+    - BP và CO giảm về 0 khi mất máu khoảng 40 - 45%
+    - [[./img/xuatHuyetvaCO_BP.jpg]]
+    - Bù trừ của giao cảm:
+      + Co tiểu động mạch, co tĩnh mạch và bể chứa tĩnh mạch, tăng hoạt động tim. 
+      + Nếu không có phản xạ giao cảm, mất 15-20% trong 30 phút có thể tử vong. 
+      + Giao cảm giúp duy trì HA hơn so với duy trì CO. 
+      + Điều thú vị: Cao nguyên thứ 2 xuất hiện ở mức huyết áp 50mmHg, do kích hoạt phản xạ "thiếu máu cục bộ hệ thần kinh trung ương" (kích thích cực độ hệ giao cảm do thếu oxy não hoặc tích tụ CO2), đây là nỗ lực cuối cùng. 
+    - Lưu lượng vành và não: giao cảm không gây co mạch đáng kể ở mạch và não do cơ chế điều hòa tại chỗ. Về cơ bản lưu lượng vành và não không giảm đáng kể chừng nào /huyết áp trung bình không giảm dưới 70mmHg/
+*** Sốc bù trù
+    - Các cơ chế phản hồi âm
+      1. Phản xạ thụ thể áp lực
+      2. Phản xạ thiếu máu cục bộ thần kinh trung ương
+      3. Reverse stress-relaxation: khiến các mạch máu co lại quanh thể tích máu bị giảm sút, nhờ đó thể tích máu hiện có lấp đầy hệ tuần hoàn một cách đầy đủ hơn. (10 -- 60 phút)
+      4. Renin và angiotensin II (10 -- 60 phút)
+      5. Vassopressin (10 -- 60 phút)
+      6. Epinephrin và norepinephrine bởi tủy thượng thận (30ss -- vài phút)
+      7. Bù trừ dịch: hấp thu dịch tiêu hóa, mô kẽ, giữ nước thận, khát, thèm muối. (1-- 48 giờ)
+*** Sốc tiến triển
+    - Phản hồi dương: 
+      1. Suy giảm cơ tim
+      2. Suy sụp vận mạch: Trung tâm vận mạch suy sụp nếu thiếu máu kéo dài
+      3. Tắc nghẽn vi mạch (sludged blood): dòng chậm, acid carbonic, acid lactic, sản phẩm của thiếu máu cục bộ.
+      4. Tăng tính thấm mao mạch: Thiếu oxy mao mạch không gây tăng tính thấm mao mạch cho đến giai đoạn muộn của tình trạng sốc
+      5. Độc tố từ thiếu máu cục bộ mô: histamin,serotonin, enzyme mô, endotoxin.
+      6. Suy sụp tế bào toàn thân: Giảm vận chuyển chủ động Na-K (tích tụ natri trong tb, kali ngoài tb), ức chế ty thể, lysosome vỡ, hoạt động hoocmon suy giảm (insulin). 
+      7. Hoạt tử mô (patchy)
+      8. Toan hóa máu: acid lactic, carbonic. 
+*** Sốc không hồi phục
+    - Sự cạn kiệt dự trữ Phosphate năng lượng cao: 
+      + Về cơ bản toàn bộ Creatine phosphate đã bị phân giải, ATP --> ADP --> AMP --> Adenosin. 
+      + Phân lớn adenosine này khuếch tán ra khỏi tế bào vào tuần hoàn và chuyển hóa thành acid uric -- không thể tái nhạp vào tế bào để tái tạo hệ thống phosphate adenosine. 
+      + Adenosin mới được tổng hợp chỉ 2% lượng bình thường của tế bào mỗi giờ. Khi bị cạn kiệt rất khó để bổ sung trở lại.
+*** Sinh lý học điều trị sốc
+    - Truyền máu và huyết tương: Sốc mất máu
+    - Thuốc cường giao cảm: sốc phân bố (sốc thần kinh [gây mê toàn thân sâu, gây tê tủy sống làm ức chế luồn tín hiệu giao cảm đi ra, tổn thương não gây liệt vận mạch], sốc phản vệ, sốc nhiễm trùng). Không có giá trị nhiều trong sốc xuất huyết do lúc này giao cảm đã được kích hoạt tối đa. 
+    - Tư thế đầu thấp: tư thế Trendelenburg. giúp tăng lượng máu về tim 
+    - Oxy
+    - Corticoid: Đôi khi dùng cho bệnh nhân sốc nặng vì: 1/ Làm tăng sức co bóp cơ tim trong giai đoạn muộn của sốc, 2/ Ổn định lysosome, ngăn chặn sự giải phóng enzyme lysosome vào tb chất, 3/ Hỗ trợ quá trình chuyển hóa glucose của các tb bị tổn thương nặng, 4/ Trong sốc nhiễm trùng do tình trạng suy thượng thận tương đối, và giảm tình trạng viêm quá mức.
+** Chap 25 - Điều hòa các khoang dịch cơ thể, phù
+*** Lượng xuất nhập hàng ngày
+    1. Nhập từ 2 nguồn chính # 2300ml
+       - (1) ăn uống # 2100ml
+       - (2) Tổng hợp từ oxy hóa carbohydrate khoảng 200ml
+    2. Xuất
+       - Không nhận biết #700ml: 300-400ml qua khuếch tán da (độc lập với tiết mồ hôi, khi bỏng diện rộng tốc độ bay hơi có thể tăng 10 lần 3-5 lít). 300-400ml qua hô hấp, áp suất hơi đường hô hấp ## 47mmHg, khi thời tiết lạnh áp suất hơi không khí gần bằng 0, khiến mất nước từ phổi còn lớn hơn. 
+       - Qua mồ hôi: thông thường khoảng 100ml/ngày, khi nắng nóng hoặc vận động nặng có thể lên tới 1-2L/giờ. 
+       - Qua phân: bình thường 100ml/ngày
+       - Qua thận: 0.5 - 20LL/ngày
+*** Các khoang dịch cơ thể
+    1. Các khoang dịch cơ thể
+       - Dịch nội bào
+       - Dịch ngoại bào: gồm dịch kẽ và huyết tương. Có 1 khoang nhỏ khác gọi là dịch xuyên tb (transcellular fluid) gồm màng hoạt dịch, màg ngoài tim, dịch não tủy, dịch nội nhãn; thường được xem là một loại dịch ngoại bào chuyên biệt, 1-2 lít.
+       - Phụ thuộc độ tuổi, khối lượng cơ và tỷ lệ khối lượng mỡ. Nam 70kg, có khoảng 60% nước, tức #42 lít. Nữ #50% nước do mỡ nhiều hơn. Người già giảm tỷ lệ nước do giảm khối cơ, tăng mỡ. Trẻ sơ sinh #70 -75% nước. 
+    2. Dịch nội bào
+       - Chiếm 2/3 dịch cơ thể. #40% trọng lượng cơ thể. 
+    3. Dịch ngoại bào
+       - Chiếm 1/2 dịch cơ thể. #20% trọng lượng cơ thể. 
+       - 3/4 là dịch kẽ. 1/4 huyết tương (#3 lít, không tính tb máu)
+    4. Thể tích máu
+       - #7% trọng lượng cơ thể (#5L). 60% huyết tương, 40% hồng cầu. Ở người thiếu máu nặng mức hct có thể giảm xuống thấp tới 10%, vừa đủ để duy trì sự sống.
+*** Thành phần của dịch ngoại bào và nội bào
+    - Dịch ngoại bào: Na, Cl, Ca, HCO3. Huyết tương và dịch kẽ có thành phần tương tự nhau, trừ protein ở huyết tương cao hơn 1 chút so với mô kẽ.
+    - Dịch nội bào: Ka, PO4, Mg, SO4, acid hữu cơ, protein.
+*** Trao đổi và cân bằng dịch cơ thể
+    - 80% tổng độ thẩm thấu của dịch kẽ và huyết tương là do Na, Cl
+    - 50% độ thẩm thấu dịch nội bào là do K
+    - Cân bằng thẩm thấu dịch nội và ngoại bào diễn ra rất nhanh, chỉ vài giây đến vài phút khi có sự chênh lệnh độ thẩm thấu. Điều này không có nghĩa là sự cân bằng xảy ra hoàn toàn trên toàn cơ thể trong thời gian ngắn, vì dịch thường hấp thu theo đường tiêu hóa và vận chuyển đến mô cơ thể, thường mất khoảng 30 phút để đạt cân bằng sau khi uống nước.
+*** Cân bằng trong các trạng thái bệnh lý
+    - *Các nguyên tắc cơ bản*: (1) nước di chuyển nhanh chóng qua màng tế bào nên độ thẩm thấu gần như luôn duy trì bằng nhau trong vài phút, (2) Màng tế bào hầu như hoàn toàn không thám với nhiều chất như Na, Cl; do đó tổng số osmole trong dịch nội và ngoại bào tương đối hằng định trừ khi các chất được thêm vào hoặc mất đi khỏi khoang ngoại bào.
+    - Hạ Natri máu: (1) mất natri: tiêu chảy, nôn ói, lợi tiểu, bệnh Addison (giảm bài tiết aldosterone). (2) Thừa nước: Tăng tiết ADH, ... Hạ natri máu gây phù tb, đặc biệt tb não gây đau đầu, buồn nôn, lú lẫn, mất định hướng. Hạ Natri máu chậm mạn tính (trong vài ngày) não và các mô đáp ứng bằng vận chuyển Natri, clo, Kali và chất hòa tan hữu cơ như glutamate từ nội bào ra ngoại bào làm giảm bớt phù tb. Hạ natri máu mạn nếu bù natri quá nhanh thì tb não không kịp tái hấp thu các chất hòa tan đã mất khỏi tb gây hủy myelin. 
+    - Tăng Natri máu: Mất nước (đổ mồ hôi - lượng natri trong mồ hôi ít hơn huyết tương, tuy nhiên nếu bù nước đơn thuần thì có thể hạ natri), đái tháo nhạt trung ương, đái tháo nhạt do thận, tăng aldosteron (thường kèm tăng kích thích tiết ADH, giảm bù trừ angiotensin II, hiện tượng bài niệu do áp lực, nên thường tăng natri không quá nhiều). Triệu chứng nặng thường chỉ xuất hiện khi tăng natri nhanh và vượt mức 158-160 meq/l. Tăng natri máu mạn tính cũng nên được điều trị một cách chậm rãi.
+*** Phù
+    - Phù nội bào: 3 yếu tố thường gây phù nội bào: (1) Hạ natri máu, (2) Ức chế các hệ thống chuyển hóa của các mô, (3) thiếu dinh dưỡng tế bào. VD: thiếu máu cục bộ mô gây ức chế bơm màng tb khiến natri ứ trong tb gây tăng thẩm thấu; mô viêm gây tăng tính thấm màng tb khiến natri và các ion khác khuếch tán vào trong tb làm tăng thẩm thấu nước. 
+    - Phù ngoại bào: 2 nguyên nhân: (1) rò rỉ dịch từ huyết tương ra khoảng kẽ qua các mao mạch (phụ thuộc hệ số lọc mao mạch, áp suất thủy tĩnh và áp suất keo), (2) phù bạch huyết. 
+    - Yếu tố an toàn chống lại phù mô kẽ: (1) độ giãn nở thấp và áp suất thủy tĩnh dịch kẽ tăng trong dải áp suất âm #3mmHg (2) tăng dòng chảy nạch huyết #7mmHg (3) rửa trôi protein khỏi khoảng kẽ #7mmhg. Tổng #17mmHg. 
+** Chap 26 - Giải phẫu chức năng hệ tiết niệu và hình thành nước tiểu
+*** Chức năng điều hoà nội môi
+    1. Bài tiết các sản phẩm thải chuyển hóa và hóa chất ngoại lai
+    2. Điều hòa cân bằng nước và điện giải: thận có khả năng điều hoà lượng natri nhập vào tăng hoặc giảm đến 10 lần, tương tự cho nước, kali, clo, hydro, magie, phosphate
+    3. Điều hòa huyết áp động mạch
+    4. Điều hòa cân bằng kiềm–toan
+    5. Điều hòa quá trình sinh hồng cầu
+    6. Bài tiết, chuyển hóa và bài tiết các hormone: Calcitriol
+    7. Quá trình tân tạo glucose (Gluconeogenesis): tổng hợp glucose từ acid amin và các chất tiền thân khác. Khả năng bổ sung glucose vào máu của thận khi nhịn ăn kéo dài có thể sánh ngang với gan.
+*** Giải phẫu sinh lý
+**** Tổng quan giải phẫu
+     - 2 vùng chính: (1) tuỷ gồm 8 - 10 khối tháp thận từ ranh giới vỏ tuỷ đến nhú thận, (2) vỏ thận nằm phía ngoài. Giữa các tháp thận là cấu trúc vỏ thận còn gọi là cột Bertin, các mạch thận chay trong cấu trúc này. 
+     - Cấp máu: # 22% cung lượng tim (#1100ml/phút)
+     - Hình ảnh giải phẫu [[./img/cauTrucNephrone.jpg]]
+     - Mạch máu thận: ĐM thận, động mạch gian thuỳ, ĐM cung, động mạch gian tiểu thuỳ (hay động mạch hình tia), tiểu động đến, mạng mao mạch cầu thận (áp suất # 60mmHg để lọc), tiểu động mạch đi, mạng mao mạch quanh ống (áp suất thấp # 13mmHg để tái hấp thu), tĩnh mạch gian tiểu thuỳ, tĩnh mạch cung, tĩnh mạch gian thuỳ TM thận. 
+     - Nephron: đơn vị chức năng của thận. 800.000-1.000.000 nephron. Thận không có khả năng tái sinh nephron mới, sau 40 tuổi giảm mỗi năm # 10%. Mỗi Nephron gồm cầu thận và ống thận. 
+     - Cấu tạo nephron: Cầu thận và /ống thận gần/ nằm ở vỏ thận. Từ ống lượn gần -> Quai Henle chạy sâu xuống tủy thận (nhánh xuống và phần đầu nhánh lên có thành mỏng, sau đó là đoạn thành dày), cuối nhánh lên là vết đặc do tb biểu mô chuyên hóa -> Qua vết đặc là /ống lượn xa/ cũng nằm vỏ thận như /ống lượn gần/ --> ống nối, ống góp vỏ -> ống góp tủy --> các ống góp lớn hơn đổ vào bể thận. Có khoảng 250 ống góp lớn, mỗi ống góp 4000 nephron. 
+     - Nephron vỏ vs Nephron cận tủy: 
+       + Nephron vỏ có quan Henle ngắn chỉ thâm nhập một khoảng ngắn vào vùng tủy. Toàn bộ hệ thống ống thận được bao quanh bởi một mạng lưới lớn các mao mạch quanh ống thận. 
+       + Nephron cận tủy chiếm 20-30% có quai Henle rất dài, cắm sâu vào vùng tủy. Thay vì mạng mạch quanh ống dày đặc, mạch thẳng chạy dọc xuống vùng tủy dọc theo quai Henle rồi chạy dọc lên đổ vào các TM vỏ thận. Mạch thẳng đóng vai trò trong cô đặc nước tiểu. 
+*** Sự hình thành nước tiểu
+    - Dịch lọc qua cầu thận gần như tương đương huyết tương trừ protein
+    - Na, CL, HCO3 được tái hấp thu rất cao. Acid amin và glucose được tái hấp thu hoàn toàn. 
+    - Ure, creatinin, acid uric tái hấp thu kém
+    - Nhìn chung quá trình tái hấp thu có vai trò quan trọng hơn về mặt định lượng so với bài tiết ở ống thận. Tuy nhiên, bài tiết đóng vai trò quan trọng trong lượng Kali, H và một số ít chất khác. 
+    - *Tại sao thận lại lọc lượng lớn chất hoà tan rồi lại tái hấp thu, với chi phí năng lượng lớn 10% khi nghỉ?*
+      + GFR cao cho phép loại bỏ nhanh chóng sản phẩm thải. GFR thường tỷ lệ thuận với tốc độ chuyển hoá và kích thước cơ thể
+      + GFR cao cho phép dịch cơ thể được lọc nhiều lân mỗi ngày giúp kiểm soát chính xác và nhanh chóng dịch cơ thể
+*** Đi tiểu
+    - Phản xạ đi tiểu là phản xạ tự động của tuỷ sống, có thể bị ức chế hoặc kích thích bởi các trung tâm nằm ở vỏ não hoặc thân não.
+*** Giải phẫu sinh lý bàng quang
+    - Chi phối thần king: qua các dây thần kinh chậu qua đám rối cùng - tuỷ đoạn S2 S3. Thần kinh thẹn đến cơ thắt ngoài bàng quang. 
+    - Phản xạ niệu quản - thận: khi niệu quản bị tắc nghẽn -> giao cảm đến thận -> co tiểu động mạchthận -> giảm nước tiểu thận bị nghẽn. 
+    - Bàng quang không có nước tiểu (áp suất = 0). 30 - 50ml (áp suất 5 - 10cm nước). 200-300ml áp suất tăng rất ít (trương lực nội tại của thành bàng quang). 300- 400ml áp suất tăng nhanh chóng. 
+*** Phản xạ đi tiểu
+    - Thông thường lượng nước tiểu tồn lưu < 5-10ml
+    - Các trung tâm cấp cao giữ cho phản xạ đi tiểu bị ức chế một phần. 
+    - Các bất thường phản xạ đi tiểu: 
+      + Bàng quang vô trương (atonic bladder): thần kinh cảm giác từ bàng quang đến tuỷ sống bị phá huỷ (nguyên nhân thường là chấn thương tuỷ cùng, giang mai), gây mất phản xạ căng. Bàng quang sẽ căng hết mức và tiểu không tự chủ do tràn
+      + Bàng quang tự động (automatic bladder): do tổn thương tuỷ sống phía trên tuỷ cùng.
+      + Bàng quang thần kinh không ức chế: do thiếu tín hiệu ức chế từ não, dẫn đến tình trạng đi tiểu thường xuyên
+** Chap 27 - Sự lọc cầu thận và điều hòa
+*** Sự lọc cầu thận
+    - Thành phần dịch lọc: tương tự huyết tương, trừ protein, các chất liên kết một phần với protein như canxi và acid béo. 
+    - Người trưởng thành GFR # 125 ml/p hay # 180 L/ngày
+    - Phân suất lọc trung bình # 0.2 (tức 20% huyết tương đi qua cầu thận được lọc). 
+*** Màng mao mạch cầu thận
+    - Tương tự các màng mao mạch khác trừ có 3 lớp: (1) tb nội mô phủ glycocalyx mặt lòng, (2) màng đáy là mạng lưới các sợi collagen và proteoglycan, (3) tb biểu mô có chân giả podocytes mặt ngoài màng đáy.
+    - Khả năng lọc của chất hòa tan dựa trên kích thước và điện tích (dương > âm)
+    - Bệnh thận sang thương tối thiểu (minimal-change nephropathy): cầu thận trở nên thấm hơn với protein. Trông bình thường trên kính hiển vi quang học thông thường nhưng độ phóng đại cao trên kính hiển vi điện tử cho thấy tb podocytes bị dẹt lại và chân giả bong ra khỏi màng đáy (hiện tượng xóa chân giả - podocyte effacement) 
+*** Yếu tố quyết định tốc độ lọc cầu thận
+    - Tăng: Áp suất thủy tĩnh cầu thận, áp suất keo bao Bownman. Giảm: áp suất thủy tĩnh mạch bao Bowman, áp suất keo mao mạch cầu thận
+    - Sự co thắt tiểu động mạch đi: có 2 pha (1) nếu co thắt vừa phải làm tăng áp suất thủy tĩnh cầu thận nên làm tăng GRF (2) nếu co thắt nặng (tăng sức cản tiểu động mạch đi hơn 3 lần) làm giảm lưu lượng máu thận, dẫn đến phân suất lọc và áp suất keo cầu thận tăng -> GFR giảm
+*** Lưu lượng máu thận
+    - Vỏ thận nhận phần lớn lưu lượng máu. Tủy thận chỉ nhận 1%-2% tổng lưu lượng máu thận (mạch thẳng chạy dọc quai henle cận tủy)
+*** Kiểm soát GFR và lưu lượng máu thận
+**** Yếu tố quyết định
+     - Yếu tố có tính quyết đinh GFR là áp suất thủy tĩnh cầu thận. Điều hòa bằng: thần kinh giao cảm, hormone, autacoid (tại chỗ), cơ chế điều hòa ngược nội tại. 
+**** Thần kinh giao cảm
+     - Sự kích giao cảm nhẹ đến trung bình ít gây thay đổi Lưu lượng máu thận và GFR nhưng ngay cả kích thích nhẹ cũng có thể gây giải phóng renin và tăng tái hấp thu natri và nước. 
+     - Giảm GFR trong các rối loạn cấp tính nặng từ vài phút đến vài giờ: phản ứng phòng vệ, thiếu máu não, xuất huyết nặng, gắng sức nặng. 
+**** Hormon và autocoid
+     - Norepi, epi, endothelin: co mạch thận và làm giảm GFR
+     - Angiotensin II ưu tiên co tiểu động mạch đi ở hầu hết các điều kiện sinh lý gây tăng áp suất thủy tĩnh cầu thận gây tăng GFR, làm giảm dòng chảy qua các mao mạch quanh ống làm tăng tái hấp thu natri và nước ở ống thận. 
+     - NO nguồn gốc nội mô: là một autocoid làm giảm sức cản mạch máu thận
+     - Prostaglandin và bradykinin làm giảm sức cản mạch máu thận và có xu hướng làm tăng GFR. Prostaglandin làm giãn tiểu động mạch đến. 
+**** Tự điều hòa nội tại
+     - GFR bình thường tương đối hằng định: sụt giảm huyết áp từ 70-75mmHg, và tăng 160-180mmHg thường làm thay đổi GFR dưới 10%. 
+     - Nhìn chung tự điều hòa lưu lượng máu thận song song với GFR nhưng GFR được tự điều hòa hiệu quả hơn. 
+     - Phản hồng ống -- cầu (tubuloglomerular feedback) (TGF): thay đổi nồng độ natri tại vết đặc ở phần đầu ống lượn xa. Cơ chế phản hồi này đảm bảo sự cung cấp tương đối hằng định lượng natri đến ống lượn xa. Có 2 thành phần để kiểm soát GFR: (1) phản hồi tiểu động mạch đến (2) phản hồi tiểu động đi. Phức hợp cầu thận gồm vết đặc ở phần đầu ống lượn xa và tế bào cạnh cầu thận ở thành tiểu động mạch đến và đi. 
+       + Tăng natri tại vết đặc gây co tiểu động mạch đến và giảm tiết renin và ngược lại
+       + Angiotensin II làm tăng độ độ nhạy của TGF, trong khi NO và prostaglandin làm giảm độ nhạy của TGF
+     - Chế độ ăn nhiều protein và glucose làm tăng lưu lượng máu thận và GFR:
+       + Sau bữa ăn giàu prtoein lưu lượng máu thận và GFR tăng 20-30% do tăng acid amin --> tăng tái hấp thu cùng natri bằng cơ chế đồng vận chuyển ở ống lượn gần --> giảm natri tại vết đặc --> giãn tiểu động mạch đến --> tăng lưu lượng máu thận và GFR --> duy trì bài tiết natri gần bình thường và tăng bài tiết sản phẩm thải như ure
+       + Tương tự cho glucose máu cao
+       + /Mục đích chính của cơ chế phản hồi ống cầu thận (TGF) là đảm bảo sự hằng định natri clorid đến ống lượn xa nơi xảy ra quá trình xử lý nước tiểu cuối cùng. 
+** Chap 28 - Sự tái hấp thu và bài tiết ở ống thận
+*** Tái hấp thu chủ động và thụ động ở ống thận
+**** Vận chuyển chủ động
+     - Vận chuyển chủ động nguyên phát (primary active transport): sử dụng trực tiếp năng lượng VD ATP
+     - Vận chuyển chủ động thứ phát: sử dụng gián tiếp nguồn năng lượng, vd gradient ion (tái hấp thu glucose)
+     - Nước luôn được tái hấp thu thụ động qua mang tb biểu mô ống thận bằng cơ chế thẩm thấu
+     - Chất hòa tan: di chuyển qua các nối chặt (tight junction) (paracellular pathway) hoặc con đường xuyên tế bào (transcellular pathway). 
+     - Các nối chặt chứa nhiều protein (occludin, claudin, ...) các protein này quyết định tính chọn lọc với các chất khác nhau. 
+     - Các chất vận chuyển /chủ động nguyên phát/ ở thận: Na-K-ATPase, H-ATPase, H-K-ATPase, Ca-ATPase. 
+     - Bơm Na-K-ATPase ở mặt bên và mặt đáy ống lượn gần (và phần lớn các đoạn của ống thận) bơm Na ra dịch kẽ, K vào tb, tạo điẹn thế âm ## -70mV bên trong tb tạo điều kiện thuận lợi (điện thế) khuếch tán Na từ lòng ống vào tb. Natri còn được hấp thu vào tb nhờ các carrier protein màng cùng vứi các chất như glucose và acid amin qua cơ chế khuếch tán hỗ trợ. 
+     - Vận chuyển /chủ động thứ phát:/ 90% glucose được tái hấp thu SGLT2 đoạn đầu ống lượn gần (đoạn S1), 10% bởi SGLT1 ở các đoạn sau của ống lượn gần. Ở mặt đáy-bên, glucose khuếch tán ra nhờ protein vận chuyển GLUT2 ở đoạn S1, và GLUT1 ở đoạn S3 ống lượn gần. 
+     - Bài tiết chủ động thứ phát: VD H vận chuyển ngịch chiều với Na tại ống lượn gần và protein trao đổi Na-H. 
+     - Ẩm bào (Pinocytosis): tái hấp thu protein ở ống lượn gần. 
+     - Ngưỡng vận chuyển tối đa với các chất được tái hấp thu chủ động: VD Glucose # 375mg/phút ở người trưởng thành, glucose sẽ xuất hiện trong nước tiểu ở điểm ngưỡng trước khi đến điểm vận chuyển tối đa. 
+     - Vận chuyển theo gradient-thời gian: sự tái hấp thu natri tại ống lượn gần không biểu hiẹn ngưỡng vận chuyển tối đa điển hình vì: phụ thuộc vào gradient điện hóa và thời gian lưu lại trong ống thận (phụ thuộc tính thấm vòng bịt (Na vào dịch kẽ bị rò rỉ lại ống)). Tại phần xa vòng bịt kín hơn thì ngưỡng vận chuyển tối đa điển hình hơn, hơn nữa ngưỡng này còn phụ thuộc hocmon vd như aldosteron. 
+**** Tái hấp thu nước
+     - Ống lượn gần có tính thấm rất cao với nước, nước được thấm thụ động theo thẩm thấu. Phần lớn qua các kênh aquaporin-1 (AQP-1) trên màng tế bào, và qua các vòng bịt. 
+     - Nhánh lên quai Henle, tính thấm nước luôn ở mức thấp, hầu như không có nước tái hấp thu. 
+     - Ống lượn xa trở đi ít thấm hơn với nước, Tuy nhiên ADH có thể làm tăng mạnh tính thấm bằng cách gia tăng số lượng kênh aquaporin-2 (AQP-2). 
+     - 
+**** Tái hấp thu clo, ure và các chất hoà tan khác
+     - Na tái hấp thu chủ động -> kéo theo nước -> cô đặc nước tiểu -> kéo theo chất hoà tan (cộng thêm gradient điện thế) -> tái hấp thu thụ động clo. Clo cũng được tái hấp thu chủ động thứ phát, quan trọng nhất là đồng vận chuyển với Na và K của nhánh dày quai henle và đồng vân chuyển Na ở ống lượn xa. 
+     - Ure được tái hấp thu thụ động tương tự clo nhưng mức độ thấp hơn nhiều, chỉ khoảng 50% ure lọc qua cầu thận được tái hấp thu. (90% nitơ dạng chất thải tạo ra ở gan do chuyển hoá protein được bài xuất dưới dạng ure)
+     - Creatinin gần như không được tái hấp thu. 
+*** Tái hấp thu và bài tiết ở các đoạn ống thận
+**** Ống lượn gần
+     - Thông thường 65% lượng Na và nước, cùng lượng ít hơn clo được tái hấp thu tại đây. 
+     - Có bờ bàn chải mặt luminal và lượng lớn kênh giúp tái hấp thu tốt. 
+     - Na Co-transport với Glucose và Acid amin. Na Counter-transport với Hydro, có vai trò quan trọng trong loại bỏ HCO3- khỏi ống thận. 
+     - Nửa đầu ống lượn gần Na tái hấp thu ưu tiên đồng vận với Glucose và acid amin, kéo theo bicarbonate và các ion hữu cơ. Nửa sau hầu như không còn Glucose và chỉ còn rất ít acid amin, thay vào đó nồng độ clo cao - tái hấp thu clo đoạn này. Lượng nhỏ clo cũng được tái hấp thu thông qua kênh đặc hiệu trên màng tb ống lượn gần. 
+     - /Nồng độ các chất dọc theo ống lượn gần:/ Vì tính thấm của nước ở ống lượn gần rất lớn nên nông độ Natri gần như hằng định (dùng lượng hấp thu lớn), và tổng nồng độ các chất hoà tan (áp suất thẩm thấu) về cơ bản vẫn hằng định dọc theo ống lượn gần. 
+     - Acid và base hữu cơ như muối mật, oxalate, urate, và các catecholamin được bài tiết ở ống lượn gần và gần như không tái hấp thu. 
+     - K (tham khảo): được tái hấp thu qua nối chặt (con đường cạnh tế bào) nhờ solvent drag và gradient điện thế. 
+**** Quai Henle
+     - Đoạn mỏng: màng tb biểu mô mỏng, không bờ bàn chải, ít ty thể và hoạt động chuyển hoá tối thiểu. 
+       + Đoạn mỏng nhánh xuống: 20% lượng nước được lọc được tái hấp thu tại đây do có nhiều kênh dẫn nước AQP-1. Không tái hấp thu đáng kể Ca, HCO3, Mg.
+       + Đoạn mỏng nhánh lên (và phần dày) cơ bản là không thấm nước. đoạn mỏng nhánh lên tái hấp thu Ca, HCO3, Mg thấp hơn nhiều so với phần dày. 
+     - Đoạn dày: nửa đoạn trên của nhánh lên. không thấm nước
+       + Tái hấp thu chủ động nguyên phát Na qua bơm Na-K-ATPase ở màng đáy bên, Tái hấp thu chủ động thứ phát 1Na, 1K, 2Clo qua kênh đồng vận NKCC2 (vị trí tác động của lợi tiểu quai). Dù kênh NKCC2 hấp thu cân bằng điện tích nhưng lượng nhỏ K rò rỉ lại lòng ống (qua kênh ROMK) làm lòng ống dương khoảng 8mV tạo điều kiện tái hấp thu cation. 
+       + Khoảng 25% lượng tải lọc Na, K, Cl được tái hấp thu tại đây.
+       + Tái háp thu Ca, HCO3, Mg. 
+       + Na vận chuyển nghịch chiều với H+. 
+       + Hầu như không thấm nước nên khi dịch vào ống lượn xa rất loãng. 
+**** Ống lượn xa
+     - Phần đầu tiên ống lượn xa tạo thành vết đặc, một phần của phức hợp cạnh cầu thận. 
+     - Đặc tính tái hấp thu tương tự phần dày nhánh lên quai Henle. CỤ thể là tái hấp thu mạnh Na, K, Cl, nhưng gần như không thấm Ure và nước. Nên được gọi là đoạn pha loãng. 
+     - 5% tải lượng Na, Cl được tái hấp thu đoạn đầu ống lượn xa. Na tái hấp thu đồng vận chuyển Cl qua kênh NCC, lợi tiểu nhóm Thiazide tác động kênh này. 
+**** Ống lượn xa muộn và ống góp vỏ
+     - Có đặc tính và chức năng tương tự nhau. Cấu tạo từ 2 loại tế bào chính:
+       + (1) tb chính (principal cells): Tái hấp thu Na, H20; Bài tiết K
+       + (2) tb xen kẽ (intercalated cells): Loại A tái hấp thu K và HCO3-; Bài tiết H+. Loại B ngược lại. 
+     - Tế bào chính: 
+       + Tái hấp thu Natri và bài tiết Kali (Kali nội bào cao nhờ bơm Na-K-ATPase, vai trò của kênh ENaC --> rò rỉ Kali qua kênh ROMK và BK). 
+       + Đây là vị trí tác động chủ yếu của nhóm lợi tiểu giữ Kali spironolactone, eplerenone (giảm biểu hiện kênh ENaC qua trung gian aldosteron), amiloride và triamterene (ức chế trực tiếp kênh ENaC)
+       + Hình tb chính [[./img/principalCell.jpg]]
+     - Tế bào chêm: vai trò chủ đạo điều hòa thăng bằng kiềm toan. chiếm 30-40% số lượng tb trong ống góp và ống nhú.  
+       + Loại A: Bài tiết H+ nhờ bơm H-ATPase, và bơm H-K-ATPase. H+ trong tb được hình thành nhờ men carbonic anhydrase (CO2+H2O). Do đó tb chêm loại A quan trọng trong bài tiết H+ và tái hấp thu HCO3- trong trạng thái nhiễm toan. 
+       + Loại B: Chức năng ngược tb loại A. Về cơ bản là ngược vị trí bơm H-K-ATPase và H-ATPase ở màng đáy bên, HCO3-Cl exchange (pendrin) ở màng lòng ống. Có vai trò trong trạng thái nhiễm kiềm. 
+       +  Hình tb chêm A và B [[./img/tbIntercalatedA_B.jpg]]
+     - Tóm tắt chức năng
+       1. Hoàn toàn không thấm ure. giống đoạn pha loãng đầu ống lượn xa. 
+       2. Tái hấp thu Na, Cl, HCO3-, Bào tiết H+, K+; điều hòa bởi Aldosteron.
+       3. TB A kiểm soát trong tình trạng nhiễm toan, Tb BB trong kiềm. 
+       4. Kiểm soát tính thấm với H2O nhờ ADH, khi không có ADH thì gần như không thấm nước
+**** Ống góp tủy
+     - Tái hấp thu chưa đến 5% natri và nước được lọc nhưng vị trí vô cùng quan trọng quyết định lượng nước tiểu và chất hòa tan cuối cùng. 
+     - Tính thấm với nước kiểm soát bởi ADH
+     - Khác với ống góp vỏ, ống góp tủy có protein vận chuyển ure đặc hiệu giúp tái hấp thu góp phần tăng áp suất thẩm thấu dịch kẽ vùng tủy. 
+     - Có khả năng bài tiết H+ chống lại gradient lớn tương tự ống góp vỏ thận. 
+*** Nồng độ các chất hòa tan dọc theo các đoạn ống thận
+    - Hình ảnh [[./img/nongDoChatTanOngThan.jpg]]
+
+
+*** Điều hòa tái hấp thu ở ống thận
+**** Cân bằng cầu thận - ống thận
+     - Tốc độ tái hấp thu tăng lên khi độ lọc cầu thận tăng lên
+**** Các lực vật lý ở mao mạch quanh ống và dịch kẽ thận
+**** Hiện tượng bài niệu và bài xuất Na do áp suất
+**** Điều hòa Hormone với tái hấp thu
+     - Hình ảnh [[./img/hocmonDieuHoaOngThan.jpg]]
+     - Aldosteron: 
+       + tăng tái hấp thu Na, Cl, HCO3-; tăng tiết H+, K+. 
+       + Được tiết từ các tb lớp cầu vỏ tuyến thượng thận. 
+       + Vị trí tác động: principal cells của ống góp vỏ (chính). Ống lượn xa, tb chêm B, AA. 
+       + Cơ chế: kích thích bơm Na-K-ATPase ở màng đáy bên ống góp vỏ, chèn kên natri biểu mô (ENaC) trên màng luminal (tb chính). Aldosterone cũng kích thích chất đồng vận chuyển Na-Cl tại ống lượn xa. Tb chêm B kích thích hấp thu Cl qua Pendrin. Tb chêm A tăng tiết H+, tái hấp thu HCO3-.
+       + Yếu tố kích tiết Aldosterone: Nồng độ K+ ngoại bào tăng, Angiotensin II tăng (thường do thiếu Na và thiếu dịch, huyết áp thấp). 
+       + Như vậy Aldosteron tăng gây tăng giữ muối nước, hạ kali máu, kiềm chuyển hóa và ngược lại. 
+     - Angiotensin II: 
+       + Tăng tái hấp thu natri và nước. 
+       + Là hocmin giữ Na mạnh nhất trong cơ thể. 
+       + Cơ chế: Angiotensin II kích thích bài tiết Aldosterone, co tiểu động mạch đi, kích thích trực tiếp tái hấp thu Natri ở ống lượn gần, xa, henle, ống góp (kích thích bơm Na-K-ATPase màng đáy bên, kích thích trao đổi Na-H exchange đặc biệt ở ống gần NHE, kích thích đồng vận Na-HCO3 màng đáy bên). => kích thích vận chuyển Na qua cả màng luminal và màng đáy bên. 
+       + Hình ảnh [[./img/angiotensinDieuHoaOngThan.jpg]]
+     - ADH: 
+       + Quan trọng nhất là tăng thấm nước ở ống lượn xa, ống góp và ống nhú. 
+       + Cơ chế: ADH gắn thụ thể V2 ở ống lượn xa, ống góp và ống nhú --> tăng cAMP --> hoạt hóa các protein kinase --> kích thích di chuyển aquaporin-2 (AQP-2) đến phía màng luminal. Phía màng đáy bên có các aquaporin-3 và 4 không bị điều hòa bởi ADH, cung cấp con đường thoát nước. 
+       + Hình ảnh [[./img/adhDieuHoaOngThan.jpg]]
+     - Peptid lợi niệu tim: 
+       + Ức chế tái hấp thu natri và nước đặc biệt ở ống góp
+       + Giãn mạch thạn, giảm bài tiết renin --> giảm angiotensin II. 
+     - Hocmon tuyến cận giáp PTH: 
+       + Một trong những hocmon điều hòa canxi quan trọng nhất
+       + Tăng tái hấp thu canxi đặc biệt ống lượn xa và ống nối - đoạn nối ống lượn xa và ống góp vỏ. 
+       + Ức chế tái hấp thu Phosphate ở ống lượn gần
+       + Tăng tái hấp thu Mg2+ tại quai Henle. 
+**** Hoạt hóa hệ giao cảm làm tăng tái hấp thu Na
+     - Tăng tái hấp thu Na ở ống lượn gần, đoạn dày nhánh lên quai henle, qua hoạt hoát thụ thể alpha trên các tb biểu mô ống thận. 
+     - Gián tiếp qua giải phóng hệ renin- angiotensin. 

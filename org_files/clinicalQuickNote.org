@@ -447,6 +447,9 @@
     - AIN: trụ bạch cầu chỉ trong ca nặng. 
     - Hội chứng thận hư: trụ mỡ
     - Hội chứng viêm thận: trụ hồng cầu
+*** Điều trị
+    - Kinh nghiệm trong điều trị tổn thương thận cấp
+      + Cần đánh giá lúc nhập viện: bệnh nhân đang thiếu nước hay đủ (dư nước). Nếu bệnh nhân đủ hoặc dư nước thì có 2 trường hợp: (1) bệnh nhân suy tim gây suy thận, điều trị lấy bớt dịch, (2) Suy thận giai đoạn sau, lúc đầu thiếu dịch nhưng hiện tại ứ dịch, điều trị hỗ trợ, có thể bù thêm dịch. Vì vậy để phân biệt 2 trường hợp này cần đặt sonde tiểu theo dõi lượng nước tiểu và XN lại creatinin, ure sau 24 giờ để xem diễn tiến, không cần điều trị lợi tiểu mạnh tay sớm (nếu không có biểu hiện suy tim cấp rõ), sau khi quan sát 24 giờ thì hướng điều trị sẽ rõ ràng hơn. nếu can thiệp cân bằng dịch sớm quá sẽ khó đánh giá: (1) bệnh nhân thiếu dịch - hiện đủ dịch, chức năng thận đang cải thiện, mình điều trị lợi tiểu thành thiếu dịch làm suy thận năng hơn nhưng hôm sau kiểm tra lại thì creatinin vẫn giảm nhưng thực tế thận đang tệ hơn. (2) bệnh nhân dư dịch, bù dịch, hôm sau kiểm tra lại thì creatin giảm nhưng thực tế giảm giả tạo do pha loãng. 
 * Sốt kéo dài
 ** Các trường hợp sốt tương tự siêu vi nhưng kéo dài > 5-7 ngày
 *** Các tác nhân thường gặp và dấu hiệu gợi ý
