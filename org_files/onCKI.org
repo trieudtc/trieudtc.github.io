@@ -1095,3 +1095,122 @@
 **** Hoạt hóa hệ giao cảm làm tăng tái hấp thu Na
      - Tăng tái hấp thu Na ở ống lượn gần, đoạn dày nhánh lên quai henle, qua hoạt hoát thụ thể alpha trên các tb biểu mô ống thận. 
      - Gián tiếp qua giải phóng hệ renin- angiotensin. 
+** Chap 29 - Cô đặc và pha loãng nước tiểu
+*** Các cơ chế làm loãng nước tiểu
+**** Tổng quan
+     - Thận có thể bài xuất đến 20L/ngày với nồng độ thấp tới 50mOsm/L (1/6 huyết tương). 
+     - Sự pha loãng chỉ xảy ra ỏ một số đoạn của ống thận
+**** Dịch đẳng trương ở ống lượn gần
+**** Cô đặc (ưu trương) nhánh xuống quai Henle
+**** Pha loãng ở nhánh lên quai Henle
+     - Đặc biệt ở đoạn dày, Na K Cl tái hấp thu mạnh nhưng không thấm với nước ngay cả khi ADH cao. Như vậy /Dịch rời khỏi đoạn đầu ống lượn xa luôn là nhược trương bất kể có ADH hay không/ (khoảng 100mOsm/L bằng 1/3 huyết tương)
+**** Pha loãng tiếp ở ống lượn xa và ống góp khi thiếu ADH
+*** Các cơ chế làm cô đặc nước tiểu
+**** Tổng quan
+     - Thận người có thể tạo nước tiểu cô đặc tối đa 1200-1400 mOsm/L
+**** Thể tích nước tiểu bắt buộc
+     - Một người 70kg với chế độ ăn bình thường phải xuất 600miliosmole chất hoà tan mỗi ngày. Nếu khả năng cô đặc tối đa 1200mOsm/L thì thể tích nước tiêu bắt buộc 600/1200 = 0.5 l/ngày
+     - Ví dụ thú vị: Nồng độ NaCl trong nước biển #3 -3.5% (1000 - 1200mOsm/L). Uống 1 lít nước biển 1200 mOsm/L sẽ cung cấp NaCl 1200 milliosmole. Nếu khả năng cô đặc nước tiểu tối đa là 1200 mOsm/L, lượng thể tích nước tiểu cần thiết để bài xuất 1200 milliosmole này sẽ là 1,0 lít. Vậy tại sao uống nước biển lại gây mất nước? /Câu trả lời nằm ở chỗ thận cũng phải bài xuất đồng thời các chất hòa tan khác, đặc biệt là urê, vốn chiếm khoảng 600 mOsm/L khi nước tiểu được cô đặc tối đa./ Do đó, nồng độ natri clorua tối đa mà thận có thể bài xuất chỉ là khoảng 600 mOsm/L. Vì vậy, với mỗi lít nước biển uống vào, sẽ cần tới 1,5 lít thể tích nước tiểu để đào thải hết 1200 mOsm natri clorua đã uống cùng với 600 mOsm các chất hòa tan khác như urê. Điều này dẫn đến sự mất dịch ròng là 0,5 lít cho mỗi lít nước biển uống vào, giải thích tình trạng mất nước diễn ra nhanh chóng ở những nạn nhân đắm tàu uống nước biển.
+**** Tỷ trọng nước tiểu
+     - Tỷ trọng nước tiểu thường dùng trên lâm sàng để đo độ cô đặc nước tiểu. Trong hầu hết các trường hợp, tỷ trọng nước tiểu tăng tuyến tính theo sự gia tăng áp suất thẩm thấu nước tiểu. 
+     - Lưu ý, tỷ trọng nước tiểu đo khối lượng riêng trong khi độ thẩm thấu đo số lượng phân tử. Do đó trong cá trường hợp phân tử có khối lượng lớn trong nước tiểu như glucose, chất cản quang trong CDHA, một số kháng sinh thì sẽ làm tăng tỷ trọng nước tiểu rất cao nhưng nước tiểu hoàn toàn không cô đặc. 
+     - 
+**** Cô đặc nước tiểu cần ADH cao và tuỷ thận ưu trương
+**** Cơ chế nhân nồng độ ngược dòng (countercurent multiplier)
+     - Phụ thuộc vào giải phẫu đặc biệt của quai Henle và mạch thẳng. Ở người có 25% số nephron là nephron cận tuỷ có quai Henle và mạch thẳng đi sâu vào vùng tuỷ trước khi quay lại vùng vỏ. Cuối cùng ống góp cũng đóng vai trò then chốt trong cơ chế ngược dòng. 
+     - Các yếu tố chính làm tăng độ thẩm thấu dịch kẽ tuỷ thận: (1) Vận chuyển tích cực các ion ở đoạn dày nhánh lên quai Henle, (2) Vận chuyển tích cực ion từ ống góp vào khoảng kẽ tuỷ thận, (3) Khuếch tán hỗ trợ (facilitated diffusion) của Ure từ ống góp tuỷ vào khoảng kẽ tuỷ thận, (4) Chỉ khuếch tán lượng nhỏ nước từ các ống thận vùng tuỷ vào khoảng kẽ tuỷ thận. 
+     + Sự tái hấp thu lặp đi lặp lại natri clorua bởi nhánh lên dày của quai Henle cùng với dòng natri clorua mới liên tục chảy từ ống lượn gần vào quai Henle được gọi là cơ chế nhân nồng độ ngược dòng (countercurrent multiplier). Natri clorua được tái hấp thu từ nhánh lên quai Henle liên tục cộng dồn vào lượng natri clorua mới đến, qua đó "nhân" nồng độ của nó lên trong khoảng kẽ tủy thận. Sau khi đạt được nồng độ chất hòa tan cao ở vùng tủy thận và cơ chế nhân nồng độ ngược dòng chạm tới giới hạn, dòng chảy vào và chảy ra của các chất hòa tan và nước từ khoảng kẽ tủy thận sẽ cân bằng và không còn xảy ra sự gia tăng nào nữa về áp suất thẩm thấu dịch kẽ vùng tủy thận. 
+**** Vai trò ống lượn xa và ống góp trong cô đặc nước tiểu
+      - Dịch rời khỏi quai Henle chảy vào ống lượn xa duy trì ở trạng thái loãng. Phần đầu ống lượn xa tương tự phần dày nhánh lên quai henle không thấm nước. Đến đoạn sau ống lượn xa và ống góp vỏ lượng nước tái hấp thu phụ thuộc ADH. Khi nồng độ ADH cao vùng vỏ thấm nhiều hơn vùng tủy giúp duy trì áp suất thẩm thấu dịch kẽ tủy ở mức cao. 
+**** Ure góp phần tạo dịch kẽ tủy thận ưu trương
+     - Ure đóng góp 40-50% (500-600mOsm/L) độ thẩm thấu vùng tủy khi thận tạo nước tiểu cô đặc tối đa. 
+     - Khác với NaCl, ure được tái hấp thụ động từ lòng ống thận. KHi thiếu nước và ADH tăng cao, lượng lớn Ure được tái hấp thu thụ động từ ống góp tủy vào khoảng kẽ (suy thận trước thận sẽ có Ure:cre cao)
+     - Ở ống lượn gần 40-50% lượng ure được tái hấp thu nhưng nồng độ ure vẫn tăng do ure không thâm dễ như nước. Nồng độ ure tiếp tục tăng khi dich ống thận chảy vào các đoạn mỏng Henle (nhánh xuống và đầu nhánh lên), một phần do nước được tái hấp thu và một phần có sự bài tiết ure từ khoảng kẽ tủy vào nhánh mỏng quai Henle (nhờ chất vận chuyển ure UT-A2). Nhánh dày Henle, ống lươn xa và ống góp vỏ ít thấm ure, thường chỉ có lượng nhỏ được hấp thu.
+     - Ống góp tủy: nồng độ ure cao cùng chất vận chuyển UT-A1 (luminal) và UT-A3 (basalateral) tạo thuận lợi ure /khuếch tán/ vào khoảng kẽ tủy, được kích thích bởi ADH (tình trạng thiếu dịch). Sự di chuyển đồng thời nước và ure khỏi ống góp tủy trong duy trì nồng độ ure cao trong nước tiểu cuối cùng dù đang được tái hấp thu. 
+     - Người ăn nhiều đạm tạo lượng lớn ure có thể cô đặc nước tiểu tốt hơn nhiều so với người suy dinh dưỡng có nồng độ ure thấp trong khoảng kẽ khiến giảm khả năng cô đặc nước tiểu. 
+     - Cơ chế ure tuần hoàn ngược trong qua các phần tận cùng của ống thận như trên (tiết đoạn mỏng quai henle, tái hấp thu lại ống góp tủy) tạo một cơ chế bổ sung giúp tủy thận ưu trương, giúp tẳng khả năng cô đặc ure trước khi bài xuất là thiết yếu cho việc tiết kiệm dịch cơ thể khi thiếu nước trong khi vẫn đảm bảo bài tiết chất độc hại. 
+     - Khi thừa dịch, lưu lượng nước tiểu tăng lên và nồng độ ure trong ống góp tủy giảm xuống làm giảm khuếch tán ure vào khoảng kẽ tủy thận; nồng độ ADH giảm cũng làm giảm tính thấm của cả nước và ure khiến nhiều ure được bài xuất hơn. 
+**** Trao đổi ngược dòng ở mạch thẳng duy trì tính ưu trương tuỷ thận
+     - 2 đặc điểm dòng máu giúp duy trì ưu trương tuỷ thận: (1) lưu lượng máu vùng tuỷ thấp - #5% lưu lượng máu thận, (2) Các mạch thẳng hình chữ U làm giảm hiện tượng rửa trôi (sẽ rửa trôi nếu mạch máu đi xuyên qua mà không vòng ngược lại) Bộ trao đổi ngược dòng (countercurrent exchange). 
+     - Phân biệt Countercurrent Multiplier (quai henle tái hấp thu Nacl) và Countercurrent Exchanger (mạch thẳng chữ u chống rửa trôi)
+*** Tóm tắt cơ chế cô đặc nước tiểu
+**** Ống lượn gần
+     - 65% các chất điẹn giải được tái hấp thu. Nước thấm mạnh qua kênh nước AQP-1.
+     - Giữ nguyên độ thẩm thấu. 
+**** Nhánh xuống quai Henle
+     - Nước được hấp thu vào vùng tuỷ qua AQP-1, ít thấm Na CL và Ure. Khi có ADH, có bài tiết Ure thụ động nhờ chất vận chuyển ure UT-A2, độ ưu trương tuỷ có thể tới 1200mOsm/L. Khi ít ADH độ ưu trương tuỷ ít hơn. 
+     - Nước tiểu cô đặc dần khi xuống đỉnh quai. 
+**** Nhánh lên mỏng quai Henle
+     - Không thấm nước. Tái hấp thu một phần NaCl. Một phần Ure cũng được khuyếch tán từ dịch kẽ vào nhánh lên mỏng quai Henle. 
+     - Nước tiểu giảm cô đặc dần. 
+**** Nhánh lên dày quai Henle
+     - Không thấm nước. Na Cl K và các ion khác được vận chuyển tích cực vào khoảng kẽ. 
+     - Dịch rất loãng, đến # 140 mOsm/L
+**** Phần đầu ống lượn xa
+     - Tương tự nhánh lên dày quai Henle
+     - Dịch loãng đến 100 mOsm/L
+**** Phần cuối ống lượn xa và ống góp vỏ
+     - Áp suất thẩm thấm nước tiểu phụ thuộc ADH.
+     - Khi ADH cao: thấm nước mạnh. Ure không thấm nhiều, khiến nồng độ tăng lên. 
+     - Khi ADH ít: rất ít nước được tái hấp thu, trong khi các ion vẫn được tái hấp thu khiến áp suất thẩm thấu giảm tiếp. 
+**** Ống góp tuỷ trong
+     - Áp suất thẩm thấu dịch phụ thuộc vào ADH và độ thẩm thấu dịch kẽ tuỷ thận. 
+     - Khi ADH cao: thấm nước mạnh, làm tăng nồng độ ure, ure khuếch tán vào dịch kẽ với hỗ trợ của chất vận chuyển UT-A1 và UT-A3 góp phần tăng ưu trương tuỷ thận. 
+**** Một số điểm quan trọng khác. 
+     1. Thận có thể tiết nước tiểu cô đặc cao mà vẫn ít natri (dp các chất hoàn toan khác). VD: trong trường hợp mất nước mà lượng nhập natri thấp kích thích hình thành Angiotensin II và Aldosteron, 2 chất phối hợp gây tái hấp thu mạnh natri mà vẫn giữ ure và các chất hoà tan khác làm nước tiểu cô đặc. 
+     2. Lượng lớn nước tiểu loãng có thể được bài xuất mà không làm tăng bài xuất natri (do giảm ADH làm giảm tái háp thu nước ở phần cuối ống thận mà không ảnh hường tái hấp thu natri)
+     3. Tồn tại thể tích nước tiểu bắt buộc: do khả năng cô đặc của thận có hạn và nhu cầu phải thải các chất hoà tan (đặc biệt là ure). 
+*** Rối loạn khả năng cô đặc nước tiểu
+**** Cơ chế
+     - Một hoặc nhiều trong 3 bất thường sau: (1) bài tiết ADH không thích hợp, (2) suy ảim cơ chế ngược dòng làm giảm ưu trương tuỷ thận, (3) mất đáp ứng ADH ống lượng xa, ống góp vỏ và tuỷ
+**** Đái tháo nhạt trung ương
+     - KHông thể giải phóng ADH từ thuỳ sau tuyến yên do chấn thương, nhiễm trùng, hoặc bẩm sinh. 
+     - Nước tiểu có thể đến 15L/ngày. 
+     - Điều trị bằng Desmopressin tiêm, xịt mũi hoặc uống. 
+**** Đái tháo nhạt do thận
+     - Các ống thận kém đáp ứng ADH hoặc bất thường cơ chế ngược dòng làm tuỷ thận ít ưu trương. 
+     - Một số bệnh thận, lợi tiểu quai; thuốc lithium, tetracycline làm giảm đáp ứng ADH; di truyền đột biến thụ thể vasopressin V2 và gen aquaporin-2. 
+     - Phân biệt trung ương bằng tiêm demopressin mà nước tiểu không giảm anh và không tăng áp suất thẩm thấu nước tiểu trong vòng 2 giờ. 
+     - Điều trị: trị căn nguyên. Điều trị tăng natri máu bằng giảm nhập natri và dùng lợi tiểu tăng bài natri như thiazide
+
+*** Kiểm soát áp suất thẩm thấu và nồng độ natri ngoại bào
+**** Tổng quan 
+    - Natri và các anion đi kèm (chủ yếu là HCO3- và Cl) chiếm 94% tổng số Osmol ngoại bào, glucose và ure khoảng 3-5%. Tuy nhiên vì ure dễ dàng thấm qua hầu hết các màng tế bào nên nó ít tạo ra áp suất thẩm thấu hiệu quả trong trạng thái ổn định.
+    - Hai hệ thống điều hoà nồng độ natri và áp suất thẩm thấu dịch ngoại bào: (1) hệ thống thấm thấu thụ thể - ADH (osmoreceptor-ADH system) và (2) cơ chế khát. 
+**** Hệ thống điều hoà ngược Osmoreceptor-ADH
+     - Tế bào thẩm thấu thụ thể (osmoreceptor cells) — nằm ở vùng dưới đồi trước gần các nhân trên thị (supraoptic nuclei) 
+     - Các điện thế hoạt động được dẫn truyền đến thùy sau tuyến yên kích thích sự giải phóng ADH, vốn được dự trữ trong các hạt tiết (hoặc túi tiết) ở các đầu mút sợi thần kinh.
+     - /ADH được tổng hợp ở nhân trên thị và nhân cạnh não thất của vùng dưới đồi và được giải phóng từ thùy sau tuyến yên/
+     - Một vùng thần kinh thứ hai quan trọng trong việc kiểm soát áp suất thẩm thấu và bài tiết ADH nằm dọc theo vùng trước bụng của não thất ba, gọi là vùng AV3V (anteroventral region of the third ventricle)
+     - Kích thích giải phóng ADH do: tăng áp lực thẩm thấu, giảm huyết áp động mạch và/hoặc giảm thể tích máu. Khác: buồn nôn, nicotine, morphine; ngược lại rượu ức chế -gây lợi niệu sau uống rượu. 
+     - Tuy nhiên, ADH nhạy cảm áp suất thẩm thấu nhiều hơn so với thể tích máu. Chẳng hạn, sự thay đổi áp suất thẩm thấu huyết tương chỉ 1% cũng đủ để làm tăng nồng độ ADH. Ngược lại, sau khi mất máu, nồng độ ADH huyết tương không thay đổi đáng kể cho đến khi thể tích máu giảm khoảng 10%. Khi thể tích máu tiếp tục giảm sâu hơn, nồng độ ADH tăng lên nhanh chóng. 
+**** Cơ chế khát
+     - Các trung tâm thần kinh chi phối cảm giác khát: vùng dọc theo thành trước bụng của não thất ba thúc đẩy giải phóng ADH cũng kích thích cảm giác khát. 
+     - Các kích thích gây khát: (1) áp suất thẩm thấu dịch ngoại bào tăng, (2) thể tích dịch ngoại bào và huyết áp giảm, (3) Angiotensin II, (4) Khô miệng và niêm mạc thực quản, (5) kích thích ở đường tiêu hóa và hầu họng có thể làm dịu cơn khát. 
+     - Ngưỡng kích thích khát: Khi nồng độ Natri tăng 2meq/L trên mức bình thường, cơ chế khát được kích hoạt. Điều này gọi là "ngưỡng uống nước". 
+**** Rối loạn cảm giác khát và lượng nước nhập vào
+     - Chứng uống nhiều do tâm căn nhu tâm thần phân liệt, ám ảnh cưỡng chế. 
+     - Chứng vô khát: chấn thương, nhiễm trùng, phẫu thuật. 
+**** Vai trò của Angiotensin II và Aldosterone trong kiểm soát áp suất thẩm thấu và nồng độ Na dịch ngoại bào
+     - Do chúng làm tăng tái hấp thu nước cùng với Na và chừng nào cơ chế ADH và khát còn hoạt động mọi xu hướng tăng natri đều được điều chỉnh, chúng ít có tác dụng lên nồng độ natri dịch ngoại bào, trừ các trường hợp cực đoan. 
+     - Ngay cả bệnh nhân mắc cường aldosteron nguyên phát có nồng độ aldosterone cực kỳ cao - nồng độ natri huyết tương thường chỉ tăng 3-5meq/L trên mức bình thường. 
+     - Trường hợp cắt bỏ tuyến thượng thận hoặc bệnh Addison (giảm nặng hoặc thiếu hoàn toàn aldosteron) thận bị mất natri lớn, có thể dẫn đến hạ natri máu. lý do là mất natri lớn gây giảm thể tích và kích hoạt cơ chế khát gây pha loãng. 
+**** Cơ chế thèm muối
+     - Kích thích làm tăng cảm giác thèm muối: thiếu natri, giảm thể tích máu, giảm huyết áp. Tương tự cơ chế khát. 
+** Chap 30 - Điều hòa K, Ca, PO4, Mg tại thận
+*** Điều hòa Kali
+**** Tổng quan
+    - 2% Kali ngoại bào, 98% nội bào
+    - Một bữa ăn có thể chứa tới 50meq kali, lượng Kali nhập vào hàng ngày thường 50 - 200mEq. Lượng bài tiết qua phân chỉ 5-10% lượng kali nhập vào.  
+**** Điều hòa sự phân bố Kali
+    - Kali được điều chỉnh phân bố qua lại tb một cách nhanh chóng. Ăn một bữa giàu rau và trái cây có thể chứa tới 48meq vào dịch ngoại bào 14l có thể gây tăng cấp lên 3meq/L nếu không có điều hòa vào tb. 
+    - Insulin đưa K vào tb: Insulin kích hoạt bơm Na-K-ATPase. Ở người đái tháo đường thiếu insulin, K có thể tăng sau bữa ăn so với bình thường. 
+    - Aldosterone đưa K vào tb và tăng tiết K tại thận. Cũng kích hoạt bơm Na-K-ATPase đưa K vào tb. 
+    - Kích thích beta giao cảm: Catecholamin, đặc biệt epinephrine, đưa K vào tb thông qua thụ thể beta2, từ đó kích thích bơm Na-K-ATPase. Thuốc chẹn Beta như Propranolol có thể làm di chuyển K ra ngoài tb. 
+    - Toan gây tăng K, kiềm hạ K: Toan chuyển hoá gây mất K ra ngoài tế bào. Tăng nồng độ H+ gây suy giảm hoạt tính bơm Na-K-ATPase. Toan chuyển hoá còn gây giảm thải K tại thận. Kiềm chuyển hoá ngược lại. 
+    - Ly giải thế bào. 
+    - Vận động gắng sức: Giải phóng K từ cơ vân, đặc biệt người đang dùng chẹn beta hoặc người bị thiếu hụt insulin. 
+    - Mất nước và tăng áp lực thẩm thấu gây kéo nước từ trong tb ra ngoài, kéo theo tăng khuếch tán kali ra ngoài do tăng nồng độ kali nội bào. Giảm áp lực thẩm thấu gây tác dụng ngược lại. 
+**** Điều hoà sự bài tiết Kali tại thận
+     - 65% Kali được lọc sẽ tái hấp thu ở ống lượn gần. 25-30% được tái hấp thu ở phần dày nhánh lên quai Henle. Đoạn này ít ảnh hưởng đến lượng bài tiết kali tại thận. Phần ống xa, ống góp đóng vai trò quan trọng trong điều hoà hơn. 
+     - Ống lượn xa muộn và tiếp 
